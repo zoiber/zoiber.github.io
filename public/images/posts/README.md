@@ -23,6 +23,16 @@ Una carpeta por post, con el mismo nombre que su archivo en `src/data/posts/`.
 | `post-017-roles-en-una-planta/` | post-017-roles-en-una-planta.md |
 | `post-018-que-es-ot-perfiles/` | post-018-que-es-ot-perfiles.md |
 | `post-019-it-no-es-google/` | post-019-it-no-es-google.md |
+| `post-020-negocio-al-volante/` | post-020-negocio-al-volante.md |
+| `post-021-it-en-la-sombra/` | post-021-it-en-la-sombra.md |
+| `post-022-costo-parada-de-planta/` | post-022-costo-parada-de-planta.md |
+| `post-023-primera-visita-a-planta/` | post-023-primera-visita-a-planta.md |
+| `post-024-historia-it-ot/` | post-024-historia-it-ot.md |
+| `post-025-integracion-vertical/` | post-025-integracion-vertical.md |
+| `post-026-seguridad-por-oscuridad/` | post-026-seguridad-por-oscuridad.md |
+| `post-027-wannacry-vs-stuxnet/` | post-027-wannacry-vs-stuxnet.md |
+| `post-028-gemelo-fisico-y-digital/` | post-028-gemelo-fisico-y-digital.md |
+| `post-029-limite-determinista/` | post-029-limite-determinista.md |
 
 ## Convenciones
 - Nombres en minúsculas, sin espacios ni tildes: `01-portada.jpg`, `02-diagrama-purdue.png`.
