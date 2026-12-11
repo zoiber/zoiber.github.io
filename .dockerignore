@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+dist
+.lighthouseci
+.env
+.env.*
+*.log
+docs
+README.md
+docker-compose.yml

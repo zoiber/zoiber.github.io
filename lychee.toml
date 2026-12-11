@@ -1,0 +1,13 @@
+# Comprobación de enlaces rotos en el build (dist/).
+# Los enlaces al dominio definitivo aún no existen mientras el sitio está en desarrollo.
+exclude = [
+  '^https?://(www\.)?ejemplo-cliente\.com',
+  '^mailto:',
+  '^https?://localhost',
+]
+max_retries = 2
+accept = ["200..=299", "429"]
+timeout = 20
+
+# nginx sirve /privacidad desde privacidad.html: lychee debe probar también la extensión .html.
+fallback_extensions = ["html"]

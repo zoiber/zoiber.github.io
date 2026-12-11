@@ -8,12 +8,13 @@ import BlogPostPage from '@/pages/BlogPostPage';
 import ResourcesPage from '@/pages/ResourcesPage';
 import ResourcePage from '@/pages/ResourcePage';
 import ContactPage from '@/pages/ContactPage';
-import { AuthProvider } from '@/contexts/SupabaseAuthContext';
+import PrivacyPage from '@/pages/PrivacyPage';
+import TermsPage from '@/pages/TermsPage';
+import NotFoundPage from '@/pages/NotFoundPage';
 
 function App() {
   return (
-    <AuthProvider>
-      <Router basename="/">
+    <Router basename="/">
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<HomePage />} />
@@ -25,10 +26,12 @@ function App() {
             <Route path="recursos" element={<ResourcesPage />} />
             <Route path="recursos/:resourceId" element={<ResourcePage />} />
             <Route path="contacto" element={<ContactPage />} />
+            <Route path="privacidad" element={<PrivacyPage />} />
+            <Route path="terminos" element={<TermsPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
-      </Router>
-    </AuthProvider>
+    </Router>
   );
 }
 

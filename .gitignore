@@ -36,3 +36,10 @@ publicaciones/
 
 # Archivos de bloqueo de LibreOffice
 .~lock.*#
+
+# Kipudots
+.env
+.env.*
+!.env.example
+.lighthouseci/
+public/sitemap.xml

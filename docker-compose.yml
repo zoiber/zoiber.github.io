@@ -1,0 +1,21 @@
+# Las variables VITE_* se leen de un archivo .env (copia de .env.example, no versionado).
+# Solo para probar en la laptop igual que en producción:
+#   docker compose up --build   ->   http://localhost:8080
+# (Coolify no usa este archivo: construye el Dockerfile directamente.)
+services:
+  web:
+    build:
+      context: .
+      args:
+        SITE_MODE: ${SITE_MODE:-spa}
+        VITE_SITE_URL: ${VITE_SITE_URL:-http://localhost:8080}
+        VITE_GA_ID: ${VITE_GA_ID:-}
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

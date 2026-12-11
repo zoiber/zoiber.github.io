@@ -16,8 +16,7 @@ const HomePage = () => {
       </Helmet>
 
       <section id="inicio" className="relative min-h-[80vh] md:min-h-screen flex items-center justify-center overflow-hidden text-center">
-        <div className="absolute inset-0 z-0">
-          <img className="w-full h-full object-cover" alt="Fondo de fábrica moderna con redes digitales" src="https://images.unsplash.com/photo-1581092446347-a7c1b86409d3" />
+        <div className="absolute inset-0 z-0 bg-gray-900">
           <div className="absolute inset-0 hero-gradient"></div>
         </div>
         <div className="relative z-10 text-white container-custom">
