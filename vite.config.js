@@ -239,7 +239,9 @@ export default defineConfig({
 	plugins: [
 		...(isDev ? [inlineEditPlugin(), editModeDevPlugin(), iframeRouteRestorationPlugin(), selectionModePlugin()] : []),
 		react(),
-		addTransformIndexHtml
+		// Scripts del editor de Hostinger Horizons: solo en desarrollo. En producción
+		// eran 5 scripts en línea (rompían la CSP y enviaban errores/peticiones al marco padre).
+		...(isDev ? [addTransformIndexHtml] : []),
 	],
 	server: {
 		cors: true,

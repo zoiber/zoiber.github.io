@@ -1,0 +1,8 @@
+{
+  "name": "kipudots-lhci",
+  "private": true,
+  "description": "Lighthouse CI fijado con lockfile (solo para el CI).",
+  "devDependencies": {
+    "@lhci/cli": "0.17.0"
+  }
+}

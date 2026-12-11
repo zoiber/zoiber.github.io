@@ -6,19 +6,26 @@ import { supabase } from '@/lib/customSupabaseClient';
 
 const NewsletterSubscribe = () => {
   const [email, setEmail] = useState('');
+  const [web, setWeb] = useState(''); // campo trampa antispam
+  const [abierto] = useState(() => Date.now());
   const [loading, setLoading] = useState(false);
   const { toast } = useToast();
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!email) return;
+    // Antispam: los bots rellenan el campo oculto o envían en menos de 2 segundos.
+    if (web || Date.now() - abierto < 2000) {
+      setEmail('');
+      return;
+    }
 
     setLoading(true);
 
-    const { data, error } = await supabase
+    // Sin .select(): el visitante solo necesita poder INSERTAR, nunca leer la lista.
+    const { error } = await supabase
       .from('subscribers')
-      .insert([{ email: email }])
-      .select();
+      .insert([{ email: email.trim().toLowerCase() }]);
 
     setLoading(false);
 
@@ -62,10 +69,18 @@ const NewsletterSubscribe = () => {
             Únete a mi comunidad y recibe análisis, casos de éxito y recursos directamente en tu correo. Sin spam, solo contenido de valor.
           </p>
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+            <div className="hp-field" aria-hidden="true">
+              <label htmlFor="nl-web">No rellenes este campo</label>
+              <input id="nl-web" type="text" name="web" tabIndex={-1} autoComplete="off" value={web} onChange={(e) => setWeb(e.target.value)} />
+            </div>
             <div className="relative flex-grow">
-              <Mail className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" size={20} />
+              <Mail className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" size={20} aria-hidden="true" />
+              <label htmlFor="nl-email" className="sr-only">Correo electrónico</label>
               <input
+                id="nl-email"
                 type="email"
+                maxLength={254}
+                autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Tu correo electrónico"

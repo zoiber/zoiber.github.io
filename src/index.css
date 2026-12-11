@@ -199,3 +199,27 @@ body {
   -webkit-backdrop-filter: blur(3px);
   backdrop-filter: blur(3px);
 }
+
+/* Páginas legales (Kipudots) */
+.legal-content h2 { font-size: 1.5rem; font-weight: 700; margin: 2rem 0 .75rem; }
+.legal-content p, .legal-content li { color: #374151; line-height: 1.75; margin-bottom: .75rem; }
+.legal-content ul { list-style: disc; padding-left: 1.5rem; }
+.legal-content a { color: #1d4ed8; text-decoration: underline; }
+
+/* Aviso de cookies (Kipudots) */
+.cookie-banner {
+  position: fixed; left: 1rem; right: 1rem; bottom: 1rem; max-width: 40rem; margin: 0 auto;
+  background: #f3f4f6; color: #1f2937; border: 1px solid #d1d5db; border-radius: .75rem;
+  padding: 1rem 1.25rem; box-shadow: 0 10px 30px rgb(0 0 0 / .15); z-index: 60;
+}
+.cookie-banner p { margin: 0 0 .75rem; }
+.cookie-banner a { color: #1d4ed8; text-decoration: underline; }
+.cookie-banner .acciones { display: flex; flex-wrap: wrap; gap: .5rem; }
+.cookie-banner button {
+  padding: .5rem 1rem; border-radius: .5rem; cursor: pointer;
+  border: 1px solid #1d4ed8; background: #fff; color: #1e3a8a;
+}
+.cookie-banner button[data-accept] { background: #1d4ed8; color: #fff; }
+
+/* Campo trampa antispam: invisible para personas, visible para bots */
+.hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }

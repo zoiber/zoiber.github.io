@@ -13,7 +13,8 @@ import { useToast } from '@/components/ui/use-toast';
 
 const CommentForm = ({ postId, onCommentSubmitted }) => {
   const { toast } = useToast();
-  const [formData, setFormData] = useState({ nombre: '', correo: '', comentario: '' });
+  const [formData, setFormData] = useState({ nombre: '', correo: '', comentario: '', web: '' });
+  const [abierto] = useState(() => Date.now());
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleInputChange = (e) => {
@@ -22,6 +23,11 @@ const CommentForm = ({ postId, onCommentSubmitted }) => {
 
   const handleFormSubmit = async (e) => {
     e.preventDefault();
+    // Antispam: campo trampa oculto y envío demasiado rápido (bots).
+    if (formData.web || Date.now() - abierto < 3000) {
+      setFormData({ nombre: '', correo: '', comentario: '', web: '' });
+      return;
+    }
     if (!formData.nombre || !formData.correo || !formData.comentario) {
       toast({
         variant: "destructive",
@@ -36,9 +42,9 @@ const CommentForm = ({ postId, onCommentSubmitted }) => {
       .from('blog_comments')
       .insert([{
         post_id: postId,
-        nombre: formData.nombre,
-        correo: formData.correo,
-        comentario: formData.comentario
+        nombre: formData.nombre.trim(),
+        correo: formData.correo.trim().toLowerCase(),
+        comentario: formData.comentario.trim()
       }]);
 
     if (error) {
@@ -52,7 +58,7 @@ const CommentForm = ({ postId, onCommentSubmitted }) => {
         title: "¡Comentario enviado!",
         description: "Gracias por tu comentario. Será visible una vez que sea aprobado.",
       });
-      setFormData({ nombre: '', correo: '', comentario: '' });
+      setFormData({ nombre: '', correo: '', comentario: '', web: '' });
       if (onCommentSubmitted) onCommentSubmitted();
     }
     setIsSubmitting(false);
@@ -62,19 +68,23 @@ const CommentForm = ({ postId, onCommentSubmitted }) => {
     <div className="mt-12 pt-8 border-t">
       <h3 className="text-2xl font-bold mb-6">Deja un comentario</h3>
       <form onSubmit={handleFormSubmit} className="space-y-6">
+        <div className="hp-field" aria-hidden="true">
+          <label htmlFor="cm-web">No rellenes este campo</label>
+          <input id="cm-web" type="text" name="web" tabIndex={-1} autoComplete="off" value={formData.web} onChange={handleInputChange} />
+        </div>
         <div className="grid sm:grid-cols-2 gap-6">
           <div>
             <label htmlFor="nombre" className="block text-sm font-medium text-gray-700 mb-2">Nombre (*)</label>
-            <input type="text" id="nombre" name="nombre" value={formData.nombre} onChange={handleInputChange} required className="form-input" placeholder="Tu nombre" disabled={isSubmitting} />
+            <input type="text" id="nombre" name="nombre" value={formData.nombre} onChange={handleInputChange} required maxLength={80} autoComplete="name" className="form-input" placeholder="Tu nombre" disabled={isSubmitting} />
           </div>
           <div>
             <label htmlFor="correo" className="block text-sm font-medium text-gray-700 mb-2">Email (*)</label>
-            <input type="email" id="correo" name="correo" value={formData.correo} onChange={handleInputChange} required className="form-input" placeholder="tu@email.com" disabled={isSubmitting} />
+            <input type="email" id="correo" name="correo" value={formData.correo} onChange={handleInputChange} required maxLength={254} autoComplete="email" className="form-input" placeholder="tu@email.com" disabled={isSubmitting} />
           </div>
         </div>
         <div>
           <label htmlFor="comentario" className="block text-sm font-medium text-gray-700 mb-2">Comentario (*)</label>
-          <textarea id="comentario" name="comentario" value={formData.comentario} onChange={handleInputChange} required rows={5} className="form-textarea" placeholder="Escribe tu comentario aquí..." disabled={isSubmitting} />
+          <textarea id="comentario" name="comentario" value={formData.comentario} onChange={handleInputChange} required minLength={3} maxLength={2000} rows={5} className="form-textarea" placeholder="Escribe tu comentario aquí..." disabled={isSubmitting} />
         </div>
         <button type="submit" className="btn-primary inline-flex items-center justify-center" disabled={isSubmitting}>
           <Send className="mr-2" size={18} /> {isSubmitting ? 'Enviando...' : 'Publicar Comentario'}
@@ -118,7 +128,7 @@ const BlogPostPage = () => {
     if (!postId) return;
     const { data, error } = await supabase
       .from('blog_comments')
-      .select('*')
+      .select('id, post_id, nombre, comentario, created_at')
       .eq('post_id', postId)
       .eq('estado', 'approved')
       .order('created_at', { ascending: false });

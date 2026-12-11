@@ -8,6 +8,9 @@ import BlogPostPage from '@/pages/BlogPostPage';
 import ResourcesPage from '@/pages/ResourcesPage';
 import ResourcePage from '@/pages/ResourcePage';
 import ContactPage from '@/pages/ContactPage';
+import PrivacyPage from '@/pages/PrivacyPage';
+import TermsPage from '@/pages/TermsPage';
+import NotFoundPage from '@/pages/NotFoundPage';
 import { AuthProvider } from '@/contexts/SupabaseAuthContext';
 
 function App() {
@@ -25,6 +28,9 @@ function App() {
             <Route path="recursos" element={<ResourcesPage />} />
             <Route path="recursos/:resourceId" element={<ResourcePage />} />
             <Route path="contacto" element={<ContactPage />} />
+            <Route path="privacidad" element={<PrivacyPage />} />
+            <Route path="terminos" element={<TermsPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
       </Router>

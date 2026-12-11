@@ -1,13 +1,22 @@
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = 'https://jleorvypnywswultszmz.supabase.co';
-const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpsZW9ydnlwbnl3c3d1bHRzem16Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTkwMTYxOTMsImV4cCI6MjA3NDU5MjE5M30.ueQ7R2aTJlnZP7GTfrMOqWZ5q5npn7bHne3wwP-NUDk';
+// Valores públicos inyectados en el build (Build Variables en Coolify, .env en local).
+// La clave "anon" es pública por diseño: la seguridad de los datos depende de RLS en Supabase.
+const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
+const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
-const customSupabaseClient = createClient(supabaseUrl, supabaseAnonKey);
+if (!supabaseUrl || !supabaseAnonKey) {
+  console.error('Faltan VITE_SUPABASE_URL o VITE_SUPABASE_ANON_KEY en el build.');
+}
+
+const customSupabaseClient = createClient(
+  supabaseUrl || 'https://invalid.supabase.co',
+  supabaseAnonKey || 'missing-anon-key',
+);
 
 export default customSupabaseClient;
 
-export { 
+export {
     customSupabaseClient,
     customSupabaseClient as supabase,
 };
