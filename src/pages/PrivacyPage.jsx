@@ -23,7 +23,6 @@ const PrivacyPage = () => (
     <h2>Proveedores que tratan los datos</h2>
     <ul>
       <li><strong>Google</strong>: Analytics, solo con tu consentimiento.</li>
-      <li><strong>Unsplash</strong> y <strong>Cloudflare</strong>: sirven algunas imágenes del sitio y reciben tu dirección IP al cargarlas.</li>
       <li><strong>Contabo</strong>: servidor donde se aloja el sitio.</li>
     </ul>
     <p>Algunos de estos proveedores pueden tratar datos fuera de Ecuador, con las garantías que ofrecen en sus condiciones.</p>
@@ -35,7 +34,7 @@ const PrivacyPage = () => (
     </p>
 
     <h2>Cuánto tiempo se conservan</h2>
-    <p>Los correos que envíes, el tiempo necesario para atender tu consulta. Los datos de analítica, según la retención configurada en Google Analytics (14 meses como máximo).</p>
+    <p>Los correos que envíes, el tiempo necesario para atender tu consulta. Los datos de analítica a nivel de usuario se conservan 14 meses en Google Analytics; los informes agregados, que no identifican a nadie, se conservan de forma indefinida.</p>
 
     <h2>Tus derechos</h2>
     <p>

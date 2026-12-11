@@ -19,7 +19,7 @@ const AboutPage = () => {
   const testimonials = [{
     quote: "Desarrollo de algoritmos de machine learning para la detección de fallos en maquinaría rotativa.",
     name: "Grupo de Investigación y Desarrollo en Tecnologías Industriales (GIDTEC), Cuenca, Ecuador",
-    logo: "https://imagedelivery.net/LqiWLm-3MGbYHtFuUbcBtA/119580eb-abd9-4191-b93a-f01938786700/public"
+    logo: "/images/logos/gidtec.png"
   }];
   return <>
     <Helmet>
