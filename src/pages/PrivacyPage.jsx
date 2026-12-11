@@ -6,7 +6,7 @@ import LegalPage from '@/components/layout/LegalPage';
 const PrivacyPage = () => (
   <LegalPage
     title="Política de privacidad"
-    description="Cómo trata Pablo Lucero los datos personales de quienes visitan pablolucero.me, se suscriben al boletín o dejan comentarios."
+    description="Cómo trata Pablo Lucero los datos personales de quienes visitan pablolucero.me o le escriben."
     path="/privacidad"
   >
     <p className="text-sm text-gray-500 mb-8">Última actualización: diciembre de 2026.</p>
@@ -16,16 +16,14 @@ const PrivacyPage = () => (
 
     <h2>Qué datos se recogen y para qué</h2>
     <ul>
-      <li><strong>Boletín:</strong> tu correo electrónico, para enviarte las nuevas publicaciones. Base: tu consentimiento al suscribirte.</li>
-      <li><strong>Comentarios del blog:</strong> nombre, correo y comentario. El correo no se publica; sirve para moderar y, si hace falta, responderte. Los comentarios se publican solo tras ser aprobados.</li>
       <li><strong>Contacto por correo:</strong> los datos que incluyas en tu mensaje, para responderte.</li>
       <li><strong>Analítica (solo si la aceptas):</strong> Google Analytics 4 recoge datos de uso anónimos o seudónimos (páginas vistas, dispositivo, país aproximado) para saber qué contenidos interesan.</li>
     </ul>
 
     <h2>Proveedores que tratan los datos</h2>
     <ul>
-      <li><strong>Supabase</strong>: base de datos del boletín y los comentarios.</li>
-      <li><strong>Google</strong>: Analytics, solo con tu consentimiento, y las fuentes tipográficas (Google Fonts), que reciben tu dirección IP al cargar la página.</li>
+      <li><strong>Google</strong>: Analytics, solo con tu consentimiento.</li>
+      <li><strong>Unsplash</strong> y <strong>Cloudflare</strong>: sirven algunas imágenes del sitio y reciben tu dirección IP al cargarlas.</li>
       <li><strong>Contabo</strong>: servidor donde se aloja el sitio.</li>
     </ul>
     <p>Algunos de estos proveedores pueden tratar datos fuera de Ecuador, con las garantías que ofrecen en sus condiciones.</p>
@@ -37,7 +35,7 @@ const PrivacyPage = () => (
     </p>
 
     <h2>Cuánto tiempo se conservan</h2>
-    <p>El correo del boletín, hasta que te des de baja. Los comentarios, mientras el artículo esté publicado o hasta que pidas su eliminación. Los datos de analítica, según la retención configurada en Google Analytics (14 meses como máximo).</p>
+    <p>Los correos que envíes, el tiempo necesario para atender tu consulta. Los datos de analítica, según la retención configurada en Google Analytics (14 meses como máximo).</p>
 
     <h2>Tus derechos</h2>
     <p>

@@ -11,12 +11,10 @@ import ContactPage from '@/pages/ContactPage';
 import PrivacyPage from '@/pages/PrivacyPage';
 import TermsPage from '@/pages/TermsPage';
 import NotFoundPage from '@/pages/NotFoundPage';
-import { AuthProvider } from '@/contexts/SupabaseAuthContext';
 
 function App() {
   return (
-    <AuthProvider>
-      <Router basename="/">
+    <Router basename="/">
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<HomePage />} />
@@ -33,8 +31,7 @@ function App() {
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
-      </Router>
-    </AuthProvider>
+    </Router>
   );
 }
 

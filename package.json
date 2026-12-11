@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "vite --host :: --port 3000",
+    "dev": "vite --host 127.0.0.1 --port 3000",
     "build": "node tools/check-env.js && (node tools/generate-llms.js || true) && node tools/generate-sitemap.js && vite build",
     "preview": "vite preview --host :: --port 3000",
     "lint": "eslint . --quiet"
@@ -13,6 +13,7 @@
     "@babel/generator": "^7.26.3",
     "@babel/traverse": "^7.26.4",
     "@emotion/is-prop-valid": "^1.3.1",
+    "@fontsource/inter": "^5.3.1",
     "@radix-ui/react-alert-dialog": "^1.0.5",
     "@radix-ui/react-avatar": "^1.0.3",
     "@radix-ui/react-checkbox": "^1.0.4",
@@ -23,18 +24,17 @@
     "@radix-ui/react-slot": "^1.0.2",
     "@radix-ui/react-tabs": "^1.0.4",
     "@radix-ui/react-toast": "^1.1.5",
-    "@supabase/supabase-js": "2.30.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
     "framer-motion": "^10.16.4",
-    "gray-matter": "^4.0.3",
     "lucide-react": "^0.285.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-helmet": "^6.1.0",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "6.16.0",
+    "react-router-dom": "7.18.7",
     "rehype-raw": "^7.0.0",
+    "rehype-sanitize": "^6.0.0",
     "remark-gfm": "^4.0.1",
     "tailwind-merge": "^1.1.4",
     "tailwindcss-animate": "^1.0.7"
@@ -52,7 +52,7 @@
     "postcss": "^8.4.31",
     "tailwindcss": "^3.3.3",
     "terser": "^5.39.0",
-    "vite": "^4.4.5"
+    "vite": "4.5.14"
   },
   "engines": {
     "node": ">=20.19"

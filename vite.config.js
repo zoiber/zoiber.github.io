@@ -6,7 +6,6 @@ import editModeDevPlugin from './plugins/visual-editor/vite-plugin-edit-mode.js'
 import iframeRouteRestorationPlugin from './plugins/vite-plugin-iframe-route-restoration.js';
 import selectionModePlugin from './plugins/selection-mode/vite-plugin-selection-mode.js';
 
-const isDev = process.env.NODE_ENV !== 'production';
 
 const configHorizonsViteErrorHandler = `
 const observer = new MutationObserver((mutations) => {
@@ -200,19 +199,6 @@ const addTransformIndexHtml = {
 			},
 		];
 
-		if (!isDev && process.env.TEMPLATE_BANNER_SCRIPT_URL && process.env.TEMPLATE_REDIRECT_URL) {
-			tags.push(
-				{
-					tag: 'script',
-					attrs: {
-						src: process.env.TEMPLATE_BANNER_SCRIPT_URL,
-						'template-redirect-url': process.env.TEMPLATE_REDIRECT_URL,
-					},
-					injectTo: 'head',
-				}
-			);
-		}
-
 		return {
 			html,
 			tags,
@@ -233,7 +219,10 @@ logger.error = (msg, options) => {
 	loggerError(msg, options);
 }
 
-export default defineConfig({
+export default defineConfig(({ command }) => {
+// Solo con `vite` (servidor de desarrollo); nunca en `vite build`.
+const isDev = command === 'serve';
+return {
 	base: '/',
 	customLogger: logger,
 	plugins: [
@@ -244,11 +233,11 @@ export default defineConfig({
 		...(isDev ? [addTransformIndexHtml] : []),
 	],
 	server: {
-		cors: true,
+		// Solo accesible desde este PC.
+		host: '127.0.0.1',
 		headers: {
 			'Cross-Origin-Embedder-Policy': 'credentialless',
 		},
-		allowedHosts: true,
 	},
 	resolve: {
 		extensions: ['.jsx', '.js', '.tsx', '.ts', '.json',],
@@ -266,4 +255,5 @@ export default defineConfig({
 			]
 		}
 	}
+};
 });

@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 
 :root {
   --amber: #ffbf00;
@@ -221,5 +220,3 @@ body {
 }
 .cookie-banner button[data-accept] { background: #1d4ed8; color: #fff; }
 
-/* Campo trampa antispam: invisible para personas, visible para bots */
-.hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }

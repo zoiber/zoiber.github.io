@@ -1,6 +1,5 @@
-# Clave "anon" de Supabase (rol anon): es PÚBLICA por diseño y viaja al navegador.
-# Quedó en el historial (src/lib/customSupabaseClient.js y un dist/ antiguo).
-# Desde la adaptación a Kipudots se inyecta en el build con VITE_SUPABASE_ANON_KEY.
-# La protección de los datos depende de las políticas RLS de Supabase, no de esta clave.
+# Clave "anon" de Supabase (rol anon, pública por diseño) de un proyecto ya inexistente.
+# Quedó en el historial (src/lib/customSupabaseClient.js y un dist/ antiguo). Supabase se
+# retiró del sitio en la adaptación a Kipudots.
 6261a1e123c934251830588b6c913e5bbe027e3a:src/lib/customSupabaseClient.js:jwt:4
 21d04b6846a045329facd24bfcbd374f84b2af65:dist/assets/index-7be24d60.js:jwt:219

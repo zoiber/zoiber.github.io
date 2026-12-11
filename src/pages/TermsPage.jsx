@@ -6,7 +6,7 @@ import LegalPage from '@/components/layout/LegalPage';
 const TermsPage = () => (
   <LegalPage
     title="Términos y condiciones"
-    description="Condiciones de uso de pablolucero.me: contenido, propiedad intelectual, comentarios y responsabilidad."
+    description="Condiciones de uso de pablolucero.me: contenido, propiedad intelectual y responsabilidad."
     path="/terminos"
   >
     <p className="text-sm text-gray-500 mb-8">Última actualización: diciembre de 2026.</p>
@@ -19,9 +19,6 @@ const TermsPage = () => (
 
     <h2>Propiedad intelectual</h2>
     <p>Los textos y materiales propios pertenecen a Pablo Lucero. Puedes citarlos con enlace a la fuente. Las imágenes de terceros pertenecen a sus autores, indicados cuando corresponde.</p>
-
-    <h2>Comentarios</h2>
-    <p>Los comentarios se moderan antes de publicarse. No se publicarán mensajes ofensivos, publicitarios o ajenos al tema. Al comentar, aceptas que tu nombre y tu comentario se muestren públicamente.</p>
 
     <h2>Enlaces externos</h2>
     <p>El sitio enlaza a páginas de terceros, sobre cuyo contenido el titular no tiene control.</p>

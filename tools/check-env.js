@@ -1,20 +1,34 @@
 #!/usr/bin/env node
-// Falla el build si una variable VITE_* (pública) contiene una clave secreta.
-// Caso principal: confundir la clave "service_role" de Supabase con la "anon".
-const clave = process.env.VITE_SUPABASE_ANON_KEY || '';
-if (clave) {
-  let rol = '';
+// Falla el build si alguna variable VITE_* (pública: acaba en el navegador) parece un secreto.
+const PATRONES = [
+  [/^sb_secret_/, 'clave secreta de Supabase'],
+  [/sk_(live|test)_|rk_live_/, 'clave secreta de Stripe'],
+  [/sk-(proj|ant)-/, 'clave de API de OpenAI/Anthropic'],
+  [/AKIA[0-9A-Z]{16}/, 'clave de AWS'],
+  [/ghp_|github_pat_/, 'token de GitHub'],
+  [/-----BEGIN [A-Z ]*PRIVATE KEY/, 'clave privada'],
+];
+
+function rolJwt(valor) {
+  const partes = valor.split('.');
+  if (partes.length !== 3) return null;
   try {
-    const carga = JSON.parse(Buffer.from(clave.split('.')[1], 'base64url').toString('utf8'));
-    rol = carga.role || '';
+    return JSON.parse(Buffer.from(partes[1], 'base64url').toString('utf8')).role ?? null;
   } catch {
-    // Las claves nuevas (sb_publishable_...) no son JWT.
-    if (clave.startsWith('sb_secret_')) rol = 'secret';
-    else if (clave.startsWith('sb_publishable_')) rol = 'anon';
-  }
-  if (rol !== 'anon') {
-    console.error(`VITE_SUPABASE_ANON_KEY no es una clave pública (rol: "${rol || 'desconocido'}"). Usa la clave anon/publishable.`);
-    process.exit(1);
+    return null;
   }
 }
+
+let fallos = 0;
+for (const [nombre, valor] of Object.entries(process.env)) {
+  if (!nombre.startsWith('VITE_') || !valor) continue;
+  for (const [re, tipo] of PATRONES) {
+    if (re.test(valor)) { console.error(`${nombre}: parece una ${tipo}. No la pongas en una variable VITE_*.`); fallos++; }
+  }
+  const rol = rolJwt(valor);
+  if (rol && rol !== 'anon') { console.error(`${nombre}: JWT con rol "${rol}" (solo se admite "anon").`); fallos++; }
+}
+const ga = process.env.VITE_GA_ID;
+if (ga && !/^G-[A-Z0-9]{4,12}$/.test(ga)) { console.error(`VITE_GA_ID no tiene formato G-XXXXXXX.`); fallos++; }
+if (fallos) process.exit(1);
 console.log('check-env: OK');
