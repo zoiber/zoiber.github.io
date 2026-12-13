@@ -9,7 +9,7 @@ services:
       args:
         SITE_MODE: ${SITE_MODE:-spa}
         VITE_SITE_URL: ${VITE_SITE_URL:-http://localhost:8080}
-        VITE_GA_ID: ${VITE_GA_ID:-}
+        VITE_UMAMI_ID: ${VITE_UMAMI_ID:-}
     ports:
       - "127.0.0.1:8080:8080"
     read_only: true

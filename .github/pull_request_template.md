@@ -10,7 +10,7 @@ El CI comprueba automáticamente lo marcado con 🤖; el resto se revisa a mano.
 - [ ] Términos y condiciones
 - [ ] 🤖 Sin claves, API keys ni secretos en el frontend
 - [ ] Forzar HTTPS (Coolify/Traefik con certificado; HSTS en nginx)
-- [ ] Banner de consentimiento de cookies (si hay analítica u otras cookies)
+- [ ] Banner de consentimiento de cookies (solo si el sitio usa cookies; Umami no las usa)
 - [ ] Meta título y metadescripción en cada página
 - [ ] Imagen Open Graph (1200×630)
 - [ ] Favicon
@@ -24,5 +24,5 @@ El CI comprueba automáticamente lo marcado con 🤖; el resto se revisa a mano.
 - [ ] 🤖 Sin enlaces rotos
 - [ ] Validación de formularios
 - [ ] Protección contra spam en formularios
-- [ ] Analytics configurado (y solo tras el consentimiento)
+- [ ] Analytics (Umami) configurado solo en producción
 - [ ] Un único CTA claro por página

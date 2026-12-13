@@ -8,7 +8,7 @@ Todo sitio debe cumplirlo antes de pasar de staging a producción. El subagente 
 | 2 | Términos y condiciones | `terminos.html`: sustituir por el texto del cliente | Enlace en el pie de todas las páginas |
 | 3 | Sin secretos en el frontend | Solo variables `VITE_*` públicas; los secretos van en Coolify | 🤖 CI: búsqueda de patrones de claves en `dist/` |
 | 4 | Forzar HTTPS | Coolify/Traefik redirige http→https y emite el certificado; nginx envía HSTS | `curl -I http://dominio` → 301/302 a https |
-| 5 | Banner de cookies | `src/cookies.js`: solo aparece si hay analítica (`VITE_GA_ID`) y la carga espera al «Aceptar» | Abrir en incógnito: sin aceptar no hay peticiones a Google |
+| 5 | Banner de cookies | No hace falta con Umami, que no usa cookies. **Es obligatorio** si el sitio añade algo que sí las use (Google Analytics, píxeles, vídeos o mapas incrustados), y nada de eso se carga antes de «Aceptar» | Abrir en incógnito: sin cookies (DevTools → Application) ni peticiones a terceros (salvo `analytics.kipudots.com`) |
 | 6 | Meta título y descripción | `<title>` y `<meta name="description">` únicos por página | 🤖 Lighthouse SEO |
 | 7 | Imagen Open Graph | `public/og-image.png` 1200×630 y etiquetas `og:` | Probar con un validador de Open Graph |
 | 8 | Favicon | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | 🤖 Pruebas de humo |
@@ -22,5 +22,5 @@ Todo sitio debe cumplirlo antes de pasar de staging a producción. El subagente 
 | 16 | Sin enlaces rotos | — | 🤖 CI con lychee |
 | 17 | Validación de formularios | Atributos HTML (`required`, `type="email"`...) y validación en el servidor del formulario | Enviar el formulario vacío o con datos erróneos |
 | 18 | Protección contra spam | Campo trampa (honeypot) y/o Cloudflare Turnstile en el servicio que recibe el formulario | Revisar la configuración del servicio de formularios |
-| 19 | Analytics | `VITE_GA_ID` como Build Variable en Coolify y CSP ampliada (ver `src/analytics.js`) | Ver la visita en tiempo real tras aceptar las cookies |
+| 19 | Analytics | Umami: `VITE_UMAMI_ID` como Build Variable en Coolify, **solo en producción** (en staging, vacía) | Entrar al sitio y ver la visita en el panel de Umami |
 | 20 | Un único CTA claro | Un solo botón principal (`.cta`) por página | Revisión visual |

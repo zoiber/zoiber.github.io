@@ -10,7 +10,7 @@ COPY . .
 # Variables de build PÚBLICAS (terminan en el JavaScript del visitante).
 # En Coolify: solo estas se marcan como "Build Variable". Nunca secretos aquí.
 ARG VITE_SITE_URL
-ARG VITE_GA_ID
+ARG VITE_UMAMI_ID
 ARG DIST_DIR=dist
 RUN case "$DIST_DIR" in ""|.|./|/*|*..*) echo "DIST_DIR no válido: $DIST_DIR" >&2; exit 1;; esac \
  && npm run build \

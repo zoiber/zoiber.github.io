@@ -3,8 +3,6 @@ import { Link } from 'react-router-dom';
 import { Linkedin, X, Rss } from 'lucide-react';
 
 const Footer = () => {
-  const gaActivo = Boolean(import.meta.env.VITE_GA_ID);
-
   return (
     <footer className="bg-gray-900 text-white section-padding">
       <div className="container-custom">
@@ -40,9 +38,6 @@ const Footer = () => {
           <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             <Link to="/privacidad" className="footer-link">Política de privacidad</Link>
             <Link to="/terminos" className="footer-link">Términos y condiciones</Link>
-            {gaActivo && (
-              <button type="button" data-cookie-settings className="footer-link">Preferencias de cookies</button>
-            )}
           </nav>
           <p>&copy; {new Date().getFullYear()} Pablo Lucero. Todos los derechos reservados.</p>
         </div>

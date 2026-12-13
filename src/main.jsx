@@ -9,7 +9,7 @@ import '@fontsource/inter/latin-600.css';
 import '@fontsource/inter/latin-700.css';
 import '@fontsource/inter/latin-800.css';
 import '@/index.css';
-import { initCookieConsent } from '@/lib/cookies';
+import { initAnalytics } from '@/lib/analytics';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
@@ -17,5 +17,5 @@ ReactDOM.createRoot(document.getElementById('root')).render(
   </React.StrictMode>
 );
 
-// Aviso de cookies y Analytics (solo si VITE_GA_ID existe y el visitante acepta).
-initCookieConsent();
+// Analítica sin cookies (solo si VITE_UMAMI_ID existe).
+initAnalytics();

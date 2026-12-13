@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import LegalPage from '@/components/layout/LegalPage';
 
-// BORRADOR preparado durante la adaptación a Kipudots: Pablo debe revisarlo antes de producción.
 const PrivacyPage = () => (
   <LegalPage
     title="Política de privacidad"
@@ -17,30 +16,45 @@ const PrivacyPage = () => (
     <h2>Qué datos se recogen y para qué</h2>
     <ul>
       <li><strong>Contacto por correo:</strong> los datos que incluyas en tu mensaje, para responderte.</li>
-      <li><strong>Analítica (solo si la aceptas):</strong> Google Analytics 4 recoge datos de uso anónimos o seudónimos (páginas vistas, dispositivo, país aproximado) para saber qué contenidos interesan.</li>
+      <li><strong>Estadísticas de visitas:</strong> dirección de las páginas que visitas, fecha y hora, sitio desde el que llegas, tipo de dispositivo, sistema operativo, navegador, tamaño de pantalla, idioma y ubicación aproximada (país, región y ciudad). Sirven para saber qué contenidos interesan y mejorar el sitio.</li>
+      <li><strong>Registros técnicos del servidor:</strong> dirección IP, página solicitada y navegador, para mantener el sitio seguro y resolver fallos.</li>
     </ul>
+    <p>Las estadísticas y los registros técnicos se basan en el interés legítimo de conocer el uso del sitio, mejorarlo y protegerlo.</p>
+
+    <h2>Cómo funcionan las estadísticas</h2>
+    <p>
+      Usamos Umami, un programa instalado en nuestro propio servidor: los datos no se envían a Google ni a redes publicitarias.
+      Tu dirección IP se usa en el momento de la visita para estimar la ubicación y calcular un identificador que cambia cada mes,
+      pero no se guarda en las estadísticas. Ese identificador no contiene tu nombre ni tu correo.
+    </p>
 
     <h2>Proveedores que tratan los datos</h2>
     <ul>
-      <li><strong>Google</strong>: Analytics, solo con tu consentimiento.</li>
-      <li><strong>Contabo</strong>: servidor donde se aloja el sitio.</li>
+      <li><strong>Contabo</strong>: servidor, en Estados Unidos, donde se alojan el sitio y sus estadísticas.</li>
+      <li><strong>Hostinger</strong>: correo de info@pablolucero.me.</li>
     </ul>
-    <p>Algunos de estos proveedores pueden tratar datos fuera de Ecuador, con las garantías que ofrecen en sus condiciones.</p>
+    <p>Estos proveedores pueden tratar los datos fuera de Ecuador, con las garantías que ofrecen en sus condiciones.</p>
 
-    <h2>Cookies y almacenamiento local</h2>
-    <p>
-      El sitio guarda en tu navegador tu elección sobre las cookies. Las cookies de Google Analytics (<code>_ga</code>, <code>_ga_*</code>)
-      solo se crean si las aceptas en el aviso. Puedes cambiar de opinión en cualquier momento con «Preferencias de cookies», al pie de la página.
-    </p>
+    <h2>Cookies</h2>
+    <p>Este sitio no usa cookies ni guarda información en tu navegador para seguirte. Por eso no verás un aviso de cookies.</p>
 
     <h2>Cuánto tiempo se conservan</h2>
-    <p>Los correos que envíes, el tiempo necesario para atender tu consulta. Los datos de analítica a nivel de usuario se conservan 14 meses en Google Analytics; los informes agregados, que no identifican a nadie, se conservan de forma indefinida.</p>
+    <ul>
+      <li><strong>Correos:</strong> el tiempo necesario para atender tu consulta.</li>
+      <li><strong>Estadísticas:</strong> sin límite de tiempo, para poder comparar la evolución del sitio a lo largo de los años.</li>
+      <li><strong>Registros técnicos:</strong> no tienen un plazo fijo; los más antiguos se borran de forma automática a medida que se generan otros nuevos.</li>
+    </ul>
 
     <h2>Tus derechos</h2>
     <p>
-      Puedes pedir acceso, rectificación, eliminación, oposición o portabilidad de tus datos, y retirar tu consentimiento, escribiendo a
+      Puedes pedir acceso, rectificación, eliminación, oposición o portabilidad de tus datos escribiendo a
       {' '}<a href="mailto:info@pablolucero.me">info@pablolucero.me</a>, conforme a la Ley Orgánica de Protección de Datos Personales del Ecuador.
     </p>
+    <p>
+      Las estadísticas no nos permiten saber qué visitas son tuyas, así que normalmente no podremos localizarlas.
+      Si tu navegador ofrece «No rastrear» (Do Not Track) o «Global Privacy Control» y lo activas, tu visita no se contará en las estadísticas.
+    </p>
+    <p>También puedes presentar un reclamo ante la Superintendencia de Protección de Datos Personales.</p>
 
     <p className="mt-8"><Link to="/terminos">Ver los términos y condiciones</Link></p>
   </LegalPage>
