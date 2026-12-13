@@ -4,6 +4,7 @@ import { createLogger, defineConfig } from 'vite';
 import inlineEditPlugin from './plugins/visual-editor/vite-plugin-react-inline-editor.js';
 import editModeDevPlugin from './plugins/visual-editor/vite-plugin-edit-mode.js';
 import iframeRouteRestorationPlugin from './plugins/vite-plugin-iframe-route-restoration.js';
+import postsPlugin from './plugins/vite-plugin-posts.js';
 import selectionModePlugin from './plugins/selection-mode/vite-plugin-selection-mode.js';
 
 
@@ -227,6 +228,7 @@ return {
 	customLogger: logger,
 	plugins: [
 		...(isDev ? [inlineEditPlugin(), editModeDevPlugin(), iframeRouteRestorationPlugin(), selectionModePlugin()] : []),
+		postsPlugin(),
 		react(),
 		// Scripts del editor de Hostinger Horizons: solo en desarrollo. En producción
 		// eran 5 scripts en línea (rompían la CSP y enviaban errores/peticiones al marco padre).

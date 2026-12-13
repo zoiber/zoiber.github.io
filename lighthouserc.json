@@ -1,7 +1,7 @@
 {
   "ci": {
     "collect": {
-      "url": ["http://localhost:8080/", "http://localhost:8080/blog", "http://localhost:8080/acerca-de"],
+      "url": ["http://localhost:8080/", "http://localhost:8080/blog", "http://localhost:8080/acerca-de", "http://localhost:8080/contacto", "http://localhost:8080/blog/que-es-transformacion-digital-industrial"],
       "numberOfRuns": 1,
       "settings": { "chromeFlags": "--no-sandbox --headless=new" }
     },

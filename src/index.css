@@ -36,7 +36,7 @@ body {
 }
 
 .btn-primary {
-  @apply bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lg;
+  @apply bg-amber-500 hover:bg-amber-400 text-gray-900 font-bold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lg;
 }
 
 .btn-secondary {
@@ -127,7 +127,7 @@ body {
   @apply text-amber-500;
 }
 .prose a {
-  @apply text-amber-600 hover:text-amber-700 font-medium underline;
+  @apply text-amber-700 hover:text-amber-800 font-medium underline;
 }
 .prose figure {
   @apply my-8;

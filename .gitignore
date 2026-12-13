@@ -43,3 +43,5 @@ publicaciones/
 !.env.example
 .lighthouseci/
 public/sitemap.xml
+public/llms.txt
+public/images/portadas/

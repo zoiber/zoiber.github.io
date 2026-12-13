@@ -1,5 +1,6 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+import Seo from '@/components/Seo';
+import { paginas } from '@/data/paginas';
 import { motion } from 'framer-motion';
 import { Mail, MapPin, Linkedin } from 'lucide-react';
 
@@ -30,17 +31,15 @@ const ContactPage = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Contacto - Pablo Lucero | Hablemos de Transformación Digital</title>
-        <meta name="description" content="¿Tienes algún proyecto en mente o te interesa conversar sobre transformación digital e industria 4.0? Estaré encantado de conectar." />
-      </Helmet>
+      <Seo path="/contacto" {...paginas['/contacto']} />
 
       <div className="section-padding pt-32 min-h-[80vh] flex items-center">
         <div className="container-custom max-w-5xl">
+          <h1 className="sr-only">Contacto</h1>
           <motion.div
             className="mb-20"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 20 }}
+            animate={{ y: 0 }}
             transition={{ duration: 0.6 }}
           >
             <p className="text-2xl md:text-3xl lg:text-3xl text-gray-700 leading-relaxed max-w-5xl">
@@ -61,7 +60,7 @@ const ContactPage = () => {
                   {info.icon}
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">
+                  <p className="text-xs font-bold text-gray-600 uppercase tracking-widest mb-1">
                     {info.label}
                   </p>
                   {info.link ? (
@@ -69,7 +68,7 @@ const ContactPage = () => {
                       href={info.link}
                       target={info.id === 'linkedin' ? "_blank" : "_self"}
                       rel={info.id === 'linkedin' ? "noopener noreferrer" : ""}
-                      className="text-xl md:text-2xl font-bold text-gray-900 hover:text-amber-500 transition-colors"
+                      className="text-xl md:text-2xl font-bold text-gray-900 hover:text-amber-700 transition-colors"
                     >
                       {info.value}
                     </a>

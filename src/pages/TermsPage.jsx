@@ -2,11 +2,9 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import LegalPage from '@/components/layout/LegalPage';
 
-// BORRADOR preparado durante la adaptación a Kipudots: Pablo debe revisarlo antes de producción.
 const TermsPage = () => (
   <LegalPage
     title="Términos y condiciones"
-    description="Condiciones de uso de pablolucero.me: contenido, propiedad intelectual y responsabilidad."
     path="/terminos"
   >
     <p className="text-sm text-gray-500 mb-8">Última actualización: diciembre de 2026.</p>

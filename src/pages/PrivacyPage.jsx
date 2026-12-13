@@ -5,7 +5,6 @@ import LegalPage from '@/components/layout/LegalPage';
 const PrivacyPage = () => (
   <LegalPage
     title="Política de privacidad"
-    description="Cómo trata Pablo Lucero los datos personales de quienes visitan pablolucero.me o le escriben."
     path="/privacidad"
   >
     <p className="text-sm text-gray-500 mb-8">Última actualización: diciembre de 2026.</p>

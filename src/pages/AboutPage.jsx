@@ -1,5 +1,6 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+import Seo from '@/components/Seo';
+import { paginas } from '@/data/paginas';
 import { motion } from 'framer-motion';
 import { Award, Zap, Shield, Cpu, BarChart3, CheckCircle } from 'lucide-react';
 const AboutPage = () => {
@@ -22,19 +23,10 @@ const AboutPage = () => {
     logo: "/images/logos/gidtec.png"
   }];
   return <>
-    <Helmet>
-      <title>Acerca de - Pablo Lucero | Experto en Transformación Digital</title>
-      <meta name="description" content="Tu punto de apoyo en el viaje hacia la transformación digital. Conoce mi trayectoria, experiencia y especialización en transformación digital industrial, IIoT, ciberseguridad y más." />
-    </Helmet>
+    <Seo path="/acerca-de" {...paginas['/acerca-de']} />
     <div className="section-padding pt-32">
       <div className="container-custom">
-        <motion.div initial={{
-          opacity: 0,
-          y: 20
-        }} animate={{
-          opacity: 1,
-          y: 0
-        }} transition={{
+        <motion.div initial={{ y: 20 }} animate={{ y: 0 }} transition={{
           duration: 0.5
         }}>
           <div className="grid lg:grid-cols-3 gap-12 items-start">
@@ -45,13 +37,13 @@ const AboutPage = () => {
               </p>
               <h2 className="text-3xl font-bold mb-6 mt-8">Formación e investigación</h2>
               <p className="text-lg text-gray-600 mb-4">
-                Inicié mi camino profesional en la Universidad Politécnica Salesiana (UPS), donde trabajé durante 3 años en el Grupo de investigación y Desarrollo en Tecnologías Industriales (<a href="https://pure.ups.edu.ec/es/organisations/group-for-research-and-development-in-industrial-technologies-gid" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">GIDTEC</a>) desarrollando algoritmos de machine learning para el diagnóstico de fallos en maquinaria rotativa.
+                Inicié mi camino profesional en la Universidad Politécnica Salesiana (UPS), donde trabajé durante 3 años en el Grupo de investigación y Desarrollo en Tecnologías Industriales (<a href="https://pure.ups.edu.ec/es/organisations/group-for-research-and-development-in-industrial-technologies-gid" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">GIDTEC</a>) desarrollando algoritmos de machine learning para el diagnóstico de fallos en maquinaria rotativa.
               </p>
               <p className="text-lg text-gray-600 mb-4">
                 Posteriormente me especialicé con un Máster en Lógica, Computación e Inteligencia Artificial en la Universidad de Sevilla (España), lo que me permitió profundizar en el desarrollo de modelos inteligentes aplicados a diferentes entornos de la vida real.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Puedes revisar mis publicaciones académicas en mi perfil de <a href="https://scholar.google.com/citations?user=pmEmV9oAAAAJ&hl=es" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Google Scholar</a>.
+                Puedes revisar mis publicaciones académicas en mi perfil de <a href="https://scholar.google.com/citations?user=pmEmV9oAAAAJ&hl=es" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Google Scholar</a>.
               </p>
 
               <h2 className="text-3xl font-bold mb-6">Experiencia en la industria</h2>
@@ -76,12 +68,12 @@ const AboutPage = () => {
             </div>
             <div className="text-center">
               <div className="relative inline-block">
-                <img src="/images/pablo-lucero.jpg" alt="Foto profesional de Pablo Lucero" className="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover mx-auto shadow-lg" />
+                <img src="/images/pablo-lucero.jpg" alt="Foto profesional de Pablo Lucero" width="256" height="256" className="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover mx-auto shadow-lg" />
                 <div className="absolute bottom-2 right-2 bg-amber-500 p-3 rounded-full text-white shadow-md">
                   <Award size={24} />
                 </div>
               </div>
-              <h3 className="text-2xl font-bold mt-6">Pablo Lucero</h3>
+              <p className="text-2xl font-bold mt-6">Pablo Lucero</p>
               <p className="text-gray-500">Especialista en Industria 4.0</p>
             </div>
           </div>
@@ -101,7 +93,7 @@ const AboutPage = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Colaboraciones y Testimonios</h2>
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {testimonials.map((testimonial, index) => <div key={index} className="testimonial-card text-center">
-              <img src={testimonial.logo} alt="Logo de empresa" className="h-12 mx-auto mb-4 filter grayscale opacity-60" />
+              <img src={testimonial.logo} alt="Logo de GIDTEC" loading="lazy" className="h-12 mx-auto mb-4 filter grayscale opacity-60" />
               <p className="text-gray-600 italic mb-4">"{testimonial.quote}"</p>
               <p className="font-semibold text-gray-800">{testimonial.name}</p>
             </div>)}
