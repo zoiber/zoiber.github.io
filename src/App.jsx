@@ -5,8 +5,6 @@ import HomePage from '@/pages/HomePage';
 import AboutPage from '@/pages/AboutPage';
 import BlogListPage from '@/pages/BlogListPage';
 import BlogPostPage from '@/pages/BlogPostPage';
-import ResourcesPage from '@/pages/ResourcesPage';
-import ResourcePage from '@/pages/ResourcePage';
 import ContactPage from '@/pages/ContactPage';
 import PrivacyPage from '@/pages/PrivacyPage';
 import TermsPage from '@/pages/TermsPage';
@@ -23,8 +21,6 @@ function App() {
             <Route path="blog/:postId" element={<BlogPostPage />} />
             <Route path="portafolio" element={<BlogListPage />} />
             <Route path="portafolio/:postId" element={<BlogPostPage />} />
-            <Route path="recursos" element={<ResourcesPage />} />
-            <Route path="recursos/:resourceId" element={<ResourcePage />} />
             <Route path="contacto" element={<ContactPage />} />
             <Route path="privacidad" element={<PrivacyPage />} />
             <Route path="terminos" element={<TermsPage />} />

@@ -7,7 +7,6 @@ const navLinks = [
   { id: 'inicio', label: 'Inicio', path: '/' },
   { id: 'blog', label: 'Blog', path: '/blog' },
   { id: 'acerca-de', label: 'Acerca de', path: '/acerca-de' },
-  //{ id: 'recursos', label: 'Recursos', path: '/recursos' },
   { id: 'contacto', label: 'Contacto', path: '/contacto' }
 ];
 
