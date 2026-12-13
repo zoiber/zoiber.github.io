@@ -1,22 +1,24 @@
-// Google Analytics 4, solo tras el consentimiento. El ID es público (VITE_GA_ID).
-// Si se activa, añadir en nginx/snippets/security-headers.conf (CSP):
-//   script-src  https://www.googletagmanager.com
-//   connect-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com
-//   img-src     https://*.google-analytics.com https://www.googletagmanager.com
-let cargada = false;
+// Umami, la analítica propia de Kipudots. No usa cookies, así que no necesita aviso.
+// VITE_UMAMI_ID es el identificador público de la web en Umami. Vacío = sin analítica
+// (así debe quedar en staging).
+// El script es una copia local (public/umami.js): así un problema en el servidor de Umami
+// no puede inyectar código en el sitio. Las visitas se envían a Umami, y esa dirección
+// también está en la CSP (connect-src en nginx/snippets/security-headers.conf).
+const UMAMI = 'https://analytics.kipudots.com';
 
-export function loadAnalytics() {
-  const id = import.meta.env.VITE_GA_ID;
-  if (!id || cargada) return;
-  cargada = true;
+export function initAnalytics() {
+  const id = import.meta.env.VITE_UMAMI_ID;
+  const sitio = import.meta.env.VITE_SITE_URL;
+  // Respeta a quien pide no ser rastreado (Global Privacy Control; «No rastrear», más abajo).
+  if (!id || !sitio || navigator.globalPrivacyControl) return;
 
   const script = document.createElement('script');
   script.async = true;
-  script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+  script.src = '/umami.js';
+  script.dataset.hostUrl = UMAMI;
+  script.dataset.websiteId = id;
+  // Solo cuenta visitas en el dominio de VITE_SITE_URL.
+  script.dataset.domains = new URL(sitio).hostname;
+  script.dataset.doNotTrack = 'true';
   document.head.append(script);
-
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function gtag() { window.dataLayer.push(arguments); };
-  window.gtag('js', new Date());
-  window.gtag('config', id);
 }
