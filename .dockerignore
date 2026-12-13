@@ -1,10 +1,11 @@
 .git
 .github
 node_modules
+public/images/portadas
 dist
 .lighthouseci
-.env
-.env.*
+**/.env
+**/.env.*
 *.log
 docs
 README.md

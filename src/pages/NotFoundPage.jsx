@@ -1,13 +1,11 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+import Seo from '@/components/Seo';
+import { noEncontrada } from '@/data/paginas';
 import { Link } from 'react-router-dom';
 
 const NotFoundPage = () => (
   <>
-    <Helmet>
-      <title>Página no encontrada - Pablo Lucero</title>
-      <meta name="robots" content="noindex" />
-    </Helmet>
+    <Seo {...noEncontrada} />
     <div className="section-padding pt-32 min-h-[70vh] flex items-center">
       <div className="container-custom max-w-3xl text-center">
         <p className="text-6xl font-bold text-gradient mb-4">404</p>

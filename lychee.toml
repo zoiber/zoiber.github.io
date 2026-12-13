@@ -4,6 +4,8 @@ exclude = [
   '^https?://(www\.)?ejemplo-cliente\.com',
   '^mailto:',
   '^https?://localhost',
+  # El propio dominio: sale en canonical y og:url. Las rutas las comprueba smoke.sh.
+  '^https?://(www\.)?pablolucero\.me(/|$)',
 ]
 max_retries = 2
 accept = ["200..=299", "429"]

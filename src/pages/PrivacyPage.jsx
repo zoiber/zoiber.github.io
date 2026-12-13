@@ -5,7 +5,6 @@ import LegalPage from '@/components/layout/LegalPage';
 const PrivacyPage = () => (
   <LegalPage
     title="Política de privacidad"
-    description="Cómo trata Pablo Lucero los datos personales de quienes visitan pablolucero.me o le escriben."
     path="/privacidad"
   >
     <p className="text-sm text-gray-500 mb-8">Última actualización: diciembre de 2026.</p>
@@ -23,17 +22,17 @@ const PrivacyPage = () => (
 
     <h2>Cómo funcionan las estadísticas</h2>
     <p>
-      Usamos Umami, un programa instalado en nuestro propio servidor: los datos no se envían a Google ni a redes publicitarias.
+      Usamos un programa de estadísticas instalado en nuestro propio servidor: los datos no se envían a redes publicitarias ni a servicios de analítica de terceros.
       Tu dirección IP se usa en el momento de la visita para estimar la ubicación y calcular un identificador que cambia cada mes,
       pero no se guarda en las estadísticas. Ese identificador no contiene tu nombre ni tu correo.
     </p>
 
     <h2>Proveedores que tratan los datos</h2>
     <ul>
-      <li><strong>Contabo</strong>: servidor, en Estados Unidos, donde se alojan el sitio y sus estadísticas.</li>
-      <li><strong>Hostinger</strong>: correo de info@pablolucero.me.</li>
+      <li><strong>Proveedor de alojamiento:</strong> servidor, en Estados Unidos, donde se alojan el sitio y sus estadísticas.</li>
+      <li><strong>Proveedor de correo:</strong> buzón de info@pablolucero.me.</li>
     </ul>
-    <p>Estos proveedores pueden tratar los datos fuera de Ecuador, con las garantías que ofrecen en sus condiciones.</p>
+    <p>Estos proveedores pueden tratar los datos fuera de Ecuador, con las garantías que ofrecen en sus condiciones. Si quieres saber quiénes son, escríbenos y te lo diremos.</p>
 
     <h2>Cookies</h2>
     <p>Este sitio no usa cookies ni guarda información en tu navegador para seguirte. Por eso no verás un aviso de cookies.</p>

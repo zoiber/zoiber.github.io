@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Search } from 'lucide-react';
-import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 
 const navLinks = [
   { id: 'inicio', label: 'Inicio', path: '/' },
@@ -16,7 +16,7 @@ const Navbar = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const isBlog = location.pathname.startsWith('/blog') || location.pathname.startsWith('/portafolio');
+  const isBlog = location.pathname.startsWith('/blog');
 
   useEffect(() => {
     setActivePath(location.pathname);
@@ -43,28 +43,30 @@ const Navbar = () => {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-6">
             <motion.div
-              className="text-2xl font-bold text-gradient cursor-pointer whitespace-nowrap"
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5 }}
-              onClick={() => handleNavClick('/')}
             >
-              Pablo Lucero
+              <Link to="/" onClick={() => setIsMenuOpen(false)} className="text-2xl font-bold text-gradient whitespace-nowrap">Pablo Lucero</Link>
             </motion.div>
 
+            {/* El ancho mínimo va en este contenedor: framer-motion pone display en línea en el suyo
+                y en el móvil el buscador empujaba el botón del menú fuera de la pantalla. */}
+            <div className="hidden sm:block">
             <AnimatePresence>
               {isBlog && (
                 <motion.div
                   initial={{ opacity: 0, width: 0 }}
                   animate={{ opacity: 1, width: 'auto' }}
                   exit={{ opacity: 0, width: 0 }}
-                  className="relative hidden sm:block overflow-hidden"
+                  className="relative overflow-hidden"
                 >
                   <div className="relative">
-                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} />
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} aria-hidden="true" />
                     <input
-                      type="text"
-                      placeholder="Buscar articulos..."
+                      type="search"
+                      aria-label="Buscar artículos"
+                      placeholder="Buscar artículos..."
                       className="pl-10 pr-4 py-1.5 bg-gray-100 border-none rounded-full text-sm focus:ring-2 focus:ring-amber-500 w-48 lg:w-64 transition-all duration-300"
                       value={searchParams.get('q') || ''}
                       onChange={handleSearchChange}
@@ -73,6 +75,7 @@ const Navbar = () => {
                 </motion.div>
               )}
             </AnimatePresence>
+            </div>
           </div>
 
           <div className="hidden md:flex space-x-8">
@@ -88,7 +91,10 @@ const Navbar = () => {
           </div>
 
           <button
+            type="button"
             className="md:hidden"
+            aria-label={isMenuOpen ? 'Cerrar el menú' : 'Abrir el menú'}
+            aria-expanded={isMenuOpen}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
