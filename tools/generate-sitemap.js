@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-// Genera public/sitemap.xml en cada build: páginas fijas + artículos del blog + recursos.
+// Genera public/sitemap.xml en cada build: páginas fijas + artículos del blog.
 import fs from 'node:fs';
 import path from 'node:path';
 
 const SITE = (process.env.VITE_SITE_URL || 'https://pablolucero.me').replace(/\/$/, '');
 const raiz = process.cwd();
 
-const fijas = ['/', '/blog', '/acerca-de', '/recursos', '/contacto', '/privacidad', '/terminos'];
+const fijas = ['/', '/blog', '/acerca-de', '/contacto', '/privacidad', '/terminos'];
 
 const dirPosts = path.join(raiz, 'src/data/posts');
 const posts = fs.readdirSync(dirPosts)
@@ -18,10 +18,7 @@ const posts = fs.readdirSync(dirPosts)
     return `/blog/${id || f.replace(/\.md$/, '')}`;
   });
 
-const textoRecursos = fs.readFileSync(path.join(raiz, 'src/data/resources/resources.js'), 'utf8');
-const recursos = [...textoRecursos.matchAll(/id:\s*'([^']+)'/g)].map((m) => `/recursos/${m[1]}`);
-
-const urls = [...fijas, ...posts, ...recursos];
+const urls = [...fijas, ...posts];
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
