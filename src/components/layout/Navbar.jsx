@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Search } from 'lucide-react';
-import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import FiltroTema from '@/components/FiltroTema';
+import { useFiltrosBlog } from '@/utils/useFiltrosBlog';
 
 const navLinks = [
   { id: 'inicio', label: 'Inicio', path: '/' },
@@ -15,7 +17,7 @@ const Navbar = () => {
   const [activePath, setActivePath] = useState('/');
   const location = useLocation();
   const navigate = useNavigate();
-  const [searchParams, setSearchParams] = useSearchParams();
+  const { busqueda, cambiar } = useFiltrosBlog();
   const isBlog = location.pathname.startsWith('/blog');
 
   useEffect(() => {
@@ -26,15 +28,6 @@ const Navbar = () => {
   const handleNavClick = (path) => {
     setIsMenuOpen(false);
     navigate(path);
-  };
-
-  const handleSearchChange = (e) => {
-    const query = e.target.value;
-    if (query) {
-      setSearchParams({ q: query });
-    } else {
-      setSearchParams({});
-    }
   };
 
   return (
@@ -61,16 +54,17 @@ const Navbar = () => {
                   exit={{ opacity: 0, width: 0 }}
                   className="relative overflow-hidden"
                 >
-                  <div className="relative">
+                  <div className="relative flex items-center bg-gray-100 rounded-full [&:has(:focus-visible)]:ring-2 ring-inset ring-amber-600">
                     <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} aria-hidden="true" />
                     <input
                       type="search"
                       aria-label="Buscar artículos"
                       placeholder="Buscar artículos..."
-                      className="pl-10 pr-4 py-1.5 bg-gray-100 border-none rounded-full text-sm focus:ring-2 focus:ring-amber-500 w-48 lg:w-64 transition-all duration-300"
-                      value={searchParams.get('q') || ''}
-                      onChange={handleSearchChange}
+                      className="pl-10 pr-3 py-1.5 bg-transparent border-none rounded-full text-sm outline-none w-48 lg:w-52"
+                      value={busqueda}
+                      onChange={(e) => cambiar('q', e.target.value)}
                     />
+                    <FiltroTema className="hidden lg:inline-flex text-sm border-l border-gray-300 pl-3 pr-4" />
                   </div>
                 </motion.div>
               )}

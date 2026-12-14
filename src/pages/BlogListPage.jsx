@@ -1,54 +1,36 @@
-import React, { useState, useMemo } from 'react';
+import React, { useMemo } from 'react';
 import Seo from '@/components/Seo';
 import { paginas } from '@/data/paginas';
 import { motion } from 'framer-motion';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import FiltroTema from '@/components/FiltroTema';
 import { getAllPosts } from '../utils/blogLoader';
 import { portada, SIZES_LISTA } from '../utils/portada';
+import { useFiltrosBlog } from '../utils/useFiltrosBlog';
 
 const posts = getAllPosts();
-const categories = ['Todos', ...new Set(posts.map((post) => post.category))];
 
 const BlogListPage = () => {
-  const [searchParams] = useSearchParams();
-  const searchTerm = searchParams.get('q') || '';
-  const [selectedCategory, setSelectedCategory] = useState('Todos');
+  const { busqueda, tema } = useFiltrosBlog();
 
   const filteredPosts = useMemo(() => {
-    const categoryFiltered = selectedCategory === 'Todos'
-      ? posts
-      : posts.filter(post => post.category === selectedCategory);
-
-    return categoryFiltered.filter(post =>
-      post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      post.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
-    );
-  }, [searchTerm, selectedCategory]);
+    const texto = busqueda.toLowerCase();
+    return posts.filter((post) => (
+      (!tema || post.category === tema.categoria)
+      && (post.title.toLowerCase().includes(texto) || post.excerpt.toLowerCase().includes(texto))
+    ));
+  }, [busqueda, tema]);
 
   return (
     <>
       <Seo path="/blog" {...paginas['/blog']} />
-      <div className="section-padding pt-32 bg-white min-h-screen">
+      <div className="section-padding pt-24 bg-white min-h-screen">
         <div className="container-custom">
           <h1 className="sr-only">Blog</h1>
 
           <div className="mb-12">
-            <div className="flex flex-wrap justify-center gap-3 mb-16">
-              {categories.map((category) => (
-                <button
-                  key={category}
-                  type="button"
-                  aria-pressed={selectedCategory === category}
-                  onClick={() => setSelectedCategory(category)}
-                  className={`px-8 py-2.5 rounded-full font-bold transition-all duration-300 tracking-wide text-sm ${selectedCategory === category
-                    ? 'bg-gray-900 text-amber-400 shadow-xl scale-105'
-                    : 'bg-white text-gray-500 hover:text-amber-500 hover:bg-amber-50 border border-gray-100 shadow-sm'
-                    }`}
-                >
-                  {category}
-                </button>
-              ))}
-            </div>
+            {/* En pantallas grandes el filtro va dentro del buscador del menú. */}
+            <FiltroTema className="lg:hidden py-2 mb-2" />
 
             <div className="grid md:grid-cols-2 gap-10">
               {filteredPosts.map((post, index) => (
@@ -93,12 +75,9 @@ const BlogListPage = () => {
             {filteredPosts.length === 0 && (
               <div className="text-center py-20">
                 <p className="text-xl text-gray-500">No se encontraron artículos con esos criterios.</p>
-                <button
-                  onClick={() => setSelectedCategory('Todos')}
-                  className="mt-4 text-amber-700 font-bold hover:underline"
-                >
+                <Link to="/blog" className="inline-block mt-4 text-amber-700 font-bold hover:underline">
                   Ver todos los artículos
-                </button>
+                </Link>
               </div>
             )}
           </div>

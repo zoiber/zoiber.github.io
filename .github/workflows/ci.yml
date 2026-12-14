@@ -111,6 +111,7 @@ jobs:
         with:
           name: lighthouse
           path: .lighthouseci/
+          include-hidden-files: true # la carpeta empieza por punto
           if-no-files-found: ignore
 
       - name: Registros del contenedor si algo falla
