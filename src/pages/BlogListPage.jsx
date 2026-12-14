@@ -30,7 +30,7 @@ const BlogListPage = () => {
 
           <div className="mb-12">
             {/* En pantallas grandes el filtro va dentro del buscador del menú. */}
-            <FiltroTema className="lg:hidden py-2 mb-2" />
+            <FiltroTema etiqueta="Tema:" className="lg:hidden w-fit py-1 mb-2 z-20" />
 
             <div className="grid md:grid-cols-2 gap-10">
               {filteredPosts.map((post, index) => (

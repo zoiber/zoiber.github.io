@@ -43,16 +43,16 @@ const Navbar = () => {
               <Link to="/" onClick={() => setIsMenuOpen(false)} className="text-2xl font-bold text-gradient whitespace-nowrap">Pablo Lucero</Link>
             </motion.div>
 
-            {/* El ancho mínimo va en este contenedor: framer-motion pone display en línea en el suyo
-                y en el móvil el buscador empujaba el botón del menú fuera de la pantalla. */}
+            {/* El ancho mínimo va en este contenedor: framer-motion puede poner display en línea en el
+                suyo, y en el móvil el buscador empujaba el botón del menú fuera de la pantalla. */}
             <div className="hidden sm:block">
             <AnimatePresence>
               {isBlog && (
                 <motion.div
-                  initial={{ opacity: 0, width: 0 }}
-                  animate={{ opacity: 1, width: 'auto' }}
-                  exit={{ opacity: 0, width: 0 }}
-                  className="relative overflow-hidden"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  className="relative"
                 >
                   <div className="relative flex items-center bg-gray-100 rounded-full [&:has(:focus-visible)]:ring-2 ring-inset ring-amber-600">
                     <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} aria-hidden="true" />
@@ -64,7 +64,7 @@ const Navbar = () => {
                       value={busqueda}
                       onChange={(e) => cambiar('q', e.target.value)}
                     />
-                    <FiltroTema className="hidden lg:inline-flex text-sm border-l border-gray-300 pl-3 pr-4" />
+                    <FiltroTema className="hidden lg:block text-sm border-l border-gray-300 pl-3 pr-4" />
                   </div>
                 </motion.div>
               )}
