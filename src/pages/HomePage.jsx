@@ -11,14 +11,12 @@ const HomePage = () => {
       <Seo path="/" {...paginas['/']} />
 
       <section id="inicio" className="relative min-h-[80vh] md:min-h-screen flex items-center justify-center overflow-hidden text-center">
-        <div className="absolute inset-0 z-0 bg-gray-900">
-          <div className="absolute inset-0 hero-gradient"></div>
-        </div>
+        <div className="absolute inset-0 z-0 hero-gradient"></div>
         <div className="relative z-10 text-white container-custom">
-          <motion.h1 className="text-4xl md:text-6xl font-bold mb-4" initial={{ y: 30 }} animate={{ y: 0 }} transition={{ duration: 0.8 }}>
+          <motion.h1 className="hero-text text-4xl md:text-6xl font-bold mb-4" initial={{ y: 30 }} animate={{ y: 0 }} transition={{ duration: 0.8 }}>
             Conectando tecnología e industria
           </motion.h1>
-          <motion.p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }}>
+          <motion.p className="hero-text text-xl md:text-2xl mb-8 max-w-3xl mx-auto" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }}>
             Ideas y proyectos sobre la nueva revolución industrial.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.4 }}>
