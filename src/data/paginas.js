@@ -7,11 +7,11 @@ export const paginas = {
   },
   '/blog': {
     title: 'Blog - Pablo Lucero | Transformación Digital Industrial',
-    description: 'Tu punto de apoyo en el viaje hacia la transformación digital. Artículos y noticias sobre transformación digital industrial, Industria 4.0, IoT y automatización.',
+    description: 'Artículos sobre transformación digital industrial, Industria 4.0, IIoT, integración IT/OT y ciberseguridad industrial: tu punto de apoyo en el camino.',
   },
   '/acerca-de': {
     title: 'Acerca de - Pablo Lucero | Experto en Transformación Digital',
-    description: 'Tu punto de apoyo en el viaje hacia la transformación digital. Conoce mi trayectoria, experiencia y especialización en transformación digital industrial, IIoT, ciberseguridad y más.',
+    description: 'Conoce mi trayectoria, experiencia y especialización en transformación digital industrial, IIoT, integración IT/OT y ciberseguridad industrial.',
   },
   '/contacto': {
     title: 'Contacto - Pablo Lucero | Hablemos de Transformación Digital',
@@ -33,11 +33,22 @@ export const noEncontrada = {
   noindex: true,
 };
 
+// Google corta los títulos de más de ~60 caracteres: la marca solo se añade si cabe.
+// seoTitle y seoDescription (opcionales en la cabecera del artículo) son versiones cortas
+// para buscadores; el título visible y el de redes sociales siguen siendo el completo.
+export const LIMITE_TITULO = 60;
+export const LIMITE_DESCRIPCION = 160;
+export const tituloDePost = (post) => {
+  const base = post.seoTitle || post.title;
+  const conMarca = `${base} | Pablo Lucero`;
+  return conMarca.length <= LIMITE_TITULO ? conMarca : base;
+};
+
 export const paginaDePost = (post) => ({
   path: `/blog/${post.slug}`,
-  title: `${post.title} - Pablo Lucero | Blog`,
+  title: tituloDePost(post),
   ogTitle: post.title,
-  description: post.excerpt,
+  description: post.seoDescription || post.excerpt,
   image: post.image,
   type: 'article',
   date: post.date,

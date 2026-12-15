@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-015-cia-vs-siac/00-portada.jpg"
 excerpt: "IT protege la información con la tríada CIA, Operaciones protege a las personas y la producción con SIAC. Mismas palabras, órdenes y significados distintos."
+seoTitle: "CIA vs. SIAC: las prioridades de IT y Operaciones"
 ---
 
 Antes de entrar en materia, una aclaración sobre las siglas, porque ambas vienen del inglés y se usan así en la industria:
@@ -18,7 +19,7 @@ Ojo con un detalle de traducción: en inglés, *safety* (proteger a las personas
 ## El orden cuenta la historia
 
 <figure class="diagrama">
-  <img src="/images/posts/post-015-cia-vs-siac/01-cia-vs-siac.svg" alt="Diagrama: la tríada CIA de IT frente a la jerarquía SIAC de Operaciones, la confidencialidad pasa del primer al último puesto" />
+  <img width="625" height="577" src="/images/posts/post-015-cia-vs-siac/01-cia-vs-siac.svg" alt="Diagrama: la tríada CIA de IT frente a la jerarquía SIAC de Operaciones, la confidencialidad pasa del primer al último puesto" />
   <figcaption>CIA y SIAC: la confidencialidad pasa del primer puesto en IT al último en Operaciones.</figcaption>
 </figure>
 

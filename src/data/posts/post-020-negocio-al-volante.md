@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-020-negocio-al-volante/00-portada.jpg"
 excerpt: "En los proyectos de datos de planta, Operaciones debe conducir y IT debe poner el vehículo, la seguridad y las herramientas. Por qué ese reparto funciona y cómo aplicarlo."
+seoTitle: "El negocio al volante: quién lidera los datos operativos"
+seoDescription: "En los proyectos de datos de planta, Operaciones conduce e IT pone el vehículo, la seguridad y las herramientas. Por qué funciona y cómo aplicarlo."
 ---
 
 Hay una pregunta que se repite en casi todas las empresas que empiezan a trabajar con datos de planta: ¿quién lidera esto, IT u Operaciones? La respuesta corta es que el negocio debe ir al volante. La larga explica por qué tantos proyectos fracasan cuando se invierte ese orden, y qué hay que hacer para que el reparto funcione en la práctica y no solo en una presentación.
@@ -31,7 +33,7 @@ Si reconoces dos de los tres en tu iniciativa, el problema no es técnico: es de
 ## El reparto que funciona
 
 <figure class="diagrama">
-  <img src="/images/posts/post-020-negocio-al-volante/01-reparto-operaciones-it-ot.svg" alt="Diagrama: Operaciones al volante define el problema y valida los datos, IT pone infraestructura, ciberseguridad y herramientas, y OT traduce con PLC, SCADA e historiador" />
+  <img width="891" height="450" src="/images/posts/post-020-negocio-al-volante/01-reparto-operaciones-it-ot.svg" alt="Diagrama: Operaciones al volante define el problema y valida los datos, IT pone infraestructura, ciberseguridad y herramientas, y OT traduce con PLC, SCADA e historiador" />
   <figcaption>Operaciones conduce, IT pone el vehículo y el camino, y OT traduce entre ambos.</figcaption>
 </figure>
 

@@ -21,8 +21,13 @@ const precarga = (post, sizes) => {
   const p = portada(post, sizes);
   return `<link rel="preload" as="image" type="image/webp" imagesrcset="${p.srcSet}" imagesizes="${p.sizes}" fetchpriority="high" />`;
 };
-const lector = fs.readdirSync(path.join(DIST, 'assets')).find((f) => /^BlogPostPage-.*\.js$/.test(f));
-if (!lector) throw new Error('No se encuentra BlogPostPage-*.js en dist/assets');
+// JS de la página de artículo y del texto (markdown): se descargan a la vez que el principal.
+const trozo = (nombre) => {
+  const archivo = fs.readdirSync(path.join(DIST, 'assets')).find((f) => new RegExp(`^${nombre}-.*\\.js$`).test(f));
+  if (!archivo) throw new Error(`No se encuentra ${nombre}-*.js en dist/assets`);
+  return `<link rel="modulepreload" crossorigin href="/assets/${archivo}" />`;
+};
+const lectores = [trozo('BlogPostPage'), trozo('ContenidoPost')];
 
 function escribir(archivo, pagina, extra = []) {
   // data-react-helmet: así la web sustituye estas etiquetas al navegar, en vez de duplicarlas.
@@ -44,7 +49,7 @@ for (const post of posts) {
   const pagina = paginaDePost(post);
   escribir(`${pagina.path.slice(1)}.html`, pagina, [
     precarga(post, SIZES_ARTICULO),
-    `<link rel="modulepreload" crossorigin href="/assets/${lector}" />`,
+    ...lectores,
   ]);
 }
 escribir('404.html', noEncontrada);

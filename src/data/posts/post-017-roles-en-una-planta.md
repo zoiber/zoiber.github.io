@@ -11,7 +11,7 @@ excerpt: "Operadores, mantenimiento, seguridad, cadena de suministro e ingenier�
 Los roles de Operaciones no tienen equivalente directo en IT ni en una oficina corporativa. Entender quién hace qué es esencial antes de trabajar a través de esa frontera. Muchos proyectos digitales fallan en planta antes de escribir una línea de código, simplemente porque se entrevistó a las personas equivocadas o a ninguna. Esta es una guía rápida para quien llega desde IT y tiene que diseñar algo que se usará en el piso de producción.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-017-roles-en-una-planta/01-roles-alrededor-de-la-linea.svg" alt="Diagrama: operadores, supervisores, mantenimiento, calidad, seguridad y ambiente, cadena de suministro, ingeniería de procesos y OT alrededor de la línea de producción" />
+  <img width="716" height="398" src="/images/posts/post-017-roles-en-una-planta/01-roles-alrededor-de-la-linea.svg" alt="Diagrama: operadores, supervisores, mantenimiento, calidad, seguridad y ambiente, cadena de suministro, ingeniería de procesos y OT alrededor de la línea de producción" />
   <figcaption>Los roles que giran alrededor de una línea de producción.</figcaption>
 </figure>
 

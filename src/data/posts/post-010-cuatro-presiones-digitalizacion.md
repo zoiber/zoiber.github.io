@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-010-cuatro-presiones-digitalizacion/00-portada.jpg"
 excerpt: "Fuerza laboral, geopolítica, productividad estancada e IA: cuatro presiones que ya no permiten a la manufactura esperar para digitalizarse."
+seoTitle: "Cuatro presiones que hacen de digitalizar una supervivencia"
 ---
 
 Durante años, la digitalización industrial fue algo que se podía postergar. Había un piloto por aquí, un tablero por allá, y la sensación de que "cuando la tecnología madure, entramos". Esa espera ya no es una opción, y no porque la tecnología haya cambiado. Lo que cambió es el entorno.
@@ -54,7 +55,7 @@ Por eso la IA no es un atajo para saltarse el trabajo de datos. Es, más bien, l
 ## Por qué importa que lleguen juntas
 
 <figure class="diagrama">
-  <img src="/images/posts/post-010-cuatro-presiones-digitalizacion/01-cuatro-presiones.svg" alt="Diagrama: la crisis de la fuerza laboral, la volatilidad geopolítica, la productividad estancada y la aceleración de la IA convergen en una presión combinada" />
+  <img width="955" height="282" src="/images/posts/post-010-cuatro-presiones-digitalizacion/01-cuatro-presiones.svg" alt="Diagrama: la crisis de la fuerza laboral, la volatilidad geopolítica, la productividad estancada y la aceleración de la IA convergen en una presión combinada" />
   <figcaption>Las cuatro presiones se suman: otra ronda de pilotos ya no alcanza.</figcaption>
 </figure>
 

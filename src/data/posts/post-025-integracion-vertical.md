@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Arquitectura Industrial"
 image: "/images/posts/post-025-integracion-vertical/00-portada.jpg"
 excerpt: "Las órdenes bajan del ERP al control y los resultados suben de vuelta. Qué es la integración vertical, qué problemas resolvió y qué errores conviene evitar al implementarla."
+seoTitle: "Adiós al portapapeles: la integración vertical"
+seoDescription: "Las órdenes bajan del ERP al control y los resultados suben de vuelta. Qué es la integración vertical, qué resolvió y qué errores evitar al implementarla."
 ---
 
 Durante décadas, la información entre la oficina y la planta viajó en papel. Planificación imprimía la orden de producción, alguien la llevaba a la línea en un portapapeles, el supervisor anotaba lo producido, los rechazos y los paros, y al final del turno otra persona digitaba todo en el sistema. Con suerte, el dato llegaba al día siguiente. Con menos suerte, llegaba con errores.
@@ -33,7 +35,7 @@ Integrar verticalmente significa conectar los niveles de la empresa para que la 
 - **Hacia arriba suben los resultados:** cuánto se produjo, con qué materiales, cuánto se rechazó, cuánto tiempo estuvo parada la línea.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-025-integracion-vertical/01-flujo-erp-mes-control.svg" alt="Diagrama de secuencia: el ERP envía la orden al MES, el MES la receta al control, y los conteos y la producción confirmada suben de vuelta" />
+  <img width="789" height="415" src="/images/posts/post-025-integracion-vertical/01-flujo-erp-mes-control.svg" alt="Diagrama de secuencia: el ERP envía la orden al MES, el MES la receta al control, y los conteos y la producción confirmada suben de vuelta" />
   <figcaption>Los planes bajan y los resultados suben entre ERP, MES y control.</figcaption>
 </figure>
 

@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Arquitectura Industrial"
 image: "/images/posts/post-012-trazabilidad-automatizada/00-portada.jpg"
 excerpt: "Cuando los sistemas comparten una arquitectura de datos común, la trazabilidad deja de ser un proyecto de semanas y se vuelve un subproducto continuo de la operación."
+seoDescription: "Cuando los sistemas comparten una arquitectura de datos común, la trazabilidad deja de ser un proyecto de semanas y pasa a ser un subproducto de la operación."
 ---
 
 Pregúntale a cualquier responsable de calidad cómo prepara una auditoría y probablemente te describa algo parecido a una excavación: exportar del MES o del SCADA, cruzar con el ERP, buscar el resultado de la prueba en otra base o en un Excel, completar a mano lo que falta y rezar para que las marcas de tiempo coincidan. Son semanas de trabajo para responder una pregunta que, en teoría, ya estaba registrada.
@@ -34,7 +35,7 @@ En una planta típica los datos de trazabilidad existen, pero repartidos:
 Cada sistema cumple su propósito. Lo que no existe es el hilo que los une.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-012-trazabilidad-automatizada/01-trazabilidad-hoy-vs-meta.svg" alt="Diagrama: hoy ERP, MES, bancos de prueba y calidad se cruzan a mano en hojas de cálculo, la meta es un modelo de datos común con genealogía consultable" />
+  <img width="828" height="680" src="/images/posts/post-012-trazabilidad-automatizada/01-trazabilidad-hoy-vs-meta.svg" alt="Diagrama: hoy ERP, MES, bancos de prueba y calidad se cruzan a mano en hojas de cálculo, la meta es un modelo de datos común con genealogía consultable" />
   <figcaption>De la reconciliación manual, que toma semanas, a una genealogía consultable en minutos sobre un modelo de datos común.</figcaption>
 </figure>
 

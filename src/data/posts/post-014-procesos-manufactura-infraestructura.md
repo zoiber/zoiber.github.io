@@ -42,7 +42,7 @@ Su particularidad es la geografía: los activos están repartidos en kilómetros
 ## Qué cambia para quien diseña soluciones
 
 <figure class="diagrama">
-  <img src="/images/posts/post-014-procesos-manufactura-infraestructura/01-tres-mundos-industriales.svg" alt="Diagrama: procesos, manufactura e infraestructura crítica, cada uno con su ancla de datos" />
+  <img width="677" height="357" src="/images/posts/post-014-procesos-manufactura-infraestructura/01-tres-mundos-industriales.svg" alt="Diagrama: procesos, manufactura e infraestructura crítica, cada uno con su ancla de datos" />
   <figcaption>Cada mundo industrial tiene su propia ancla de datos.</figcaption>
 </figure>
 

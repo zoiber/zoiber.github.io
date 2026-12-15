@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-009-convergencia-it-ot/00-portada.jpg"
 excerpt: "La convergencia IT/OT no es un proyecto de integración: es alinear dos culturas con restricciones distintas. Qué la frena y cómo cerrar la brecha en planta."
+seoTitle: "Convergencia IT/OT: una cuestión de dos culturas"
 ---
 
 Cuando una empresa industrial habla de transformación digital, casi siempre la divide en frentes: uno para mantenimiento, otro para productividad, otro para energía y sostenibilidad, y uno más, normalmente aparte, para ciberseguridad. Cada frente tiene su presupuesto, su responsable y su tablero de indicadores.

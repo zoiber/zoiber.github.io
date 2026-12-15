@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Ciberseguridad Industrial"
 image: "/images/posts/post-027-wannacry-vs-stuxnet/00-portada.jpg"
 excerpt: "Los ataques sofisticados de estados acaparan titulares, pero lo que más para plantas es el ransomware que entra por IT. Qué aprender de WannaCry y Colonial Pipeline."
+seoDescription: "Los ataques de estados acaparan titulares, pero lo que más paraliza plantas es el ransomware que entra por IT. Lecciones de WannaCry y Colonial Pipeline."
 ---
 
 Cuando se habla de ciberseguridad industrial, la historia que todos recuerdan es Stuxnet: un gusano diseñado para sabotear centrifugadoras de enriquecimiento de uranio en Irán, descubierto en 2010. Fue sofisticado, dirigido, costoso y, casi con seguridad, obra de estados. Es fascinante, pero es poco representativo de lo que enfrenta una planta común.
@@ -46,7 +47,7 @@ El sistema de control no fue cifrado y aun así la operación se detuvo. Esa es 
 ## Por qué el ransomware para plantas aunque no toque el control
 
 <figure class="diagrama">
-  <img src="/images/posts/post-027-wannacry-vs-stuxnet/01-ransomware-detiene-planta.svg" alt="Diagrama: el ransomware entra por IT, cifra servidores y deja sin ERP, MES ni despacho, si no hay segmentación llega a OT, y la falta de visibilidad obliga a una parada preventiva" />
+  <img width="986" height="389" src="/images/posts/post-027-wannacry-vs-stuxnet/01-ransomware-detiene-planta.svg" alt="Diagrama: el ransomware entra por IT, cifra servidores y deja sin ERP, MES ni despacho, si no hay segmentación llega a OT, y la falta de visibilidad obliga a una parada preventiva" />
   <figcaption>Por qué el ransomware detiene una planta aunque no toque el control.</figcaption>
 </figure>
 

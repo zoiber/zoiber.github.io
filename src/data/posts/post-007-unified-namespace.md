@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Arquitectura Industrial"
 image: "/images/posts/post-007-unified-namespace/00-portada.jpg"
 excerpt: "Qué es realmente un Unified Namespace (UNS), qué no es, cómo se relaciona con MQTT, ISA-95 y Purdue, y cuándo tiene sentido implementarlo en una planta."
+seoTitle: "Qué es un Unified Namespace (UNS) y cuándo implementarlo"
 ---
 
 Si has estado cerca de una conversación de arquitectura industrial en los últimos años, seguramente escuchaste el término **Unified Namespace** o **UNS**. Aparece en conferencias, en hojas de producto de casi todos los proveedores y en propuestas de integradores. Y, como pasa con todo concepto de moda, se usa para describir cosas muy distintas: desde "tenemos un broker MQTT" hasta "rediseñamos cómo fluye la información de toda la empresa".

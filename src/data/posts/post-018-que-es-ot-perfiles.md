@@ -41,7 +41,7 @@ No todas las plantas tienen todos estos sistemas, y la frontera entre algunos (p
 ## Los perfiles bajo la sigla OT
 
 <figure class="diagrama">
-  <img src="/images/posts/post-018-que-es-ot-perfiles/01-perfiles-ot.svg" alt="Diagrama: los perfiles eléctrico, de control y de integración bajo la sigla OT, y la frontera de integración con IT" />
+  <img width="758" height="310" src="/images/posts/post-018-que-es-ot-perfiles/01-perfiles-ot.svg" alt="Diagrama: los perfiles eléctrico, de control y de integración bajo la sigla OT, y la frontera de integración con IT" />
   <figcaption>Los tres perfiles que conviven bajo la sigla OT y su frontera con IT.</figcaption>
 </figure>
 

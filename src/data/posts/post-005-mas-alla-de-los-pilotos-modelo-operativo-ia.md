@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Inteligencia Artificial"
 image: "/images/posts/post-005-mas-alla-de-los-pilotos-modelo-operativo-ia/00-portada.jpg"
 excerpt: "Un marco para pasar de pilotos y herramientas sueltas a un modelo operativo habilitado por IA: tres niveles, hoja de ruta en cinco fases, priorización, gobierno y primeros 90 días."
+seoTitle: "Más allá de los pilotos: el modelo operativo con IA"
+seoDescription: "Cómo pasar de pilotos sueltos a un modelo operativo habilitado por IA: tres niveles, hoja de ruta en cinco fases, priorización, gobierno y primeros 90 días."
 ---
 
 La ventaja competitiva de la IA no vendrá de comprar más licencias ni de acumular pilotos, sino de rediseñar cómo trabaja la organización. Esa es la idea central del [*2026 Work Trend Index*](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization) de Microsoft.
@@ -23,7 +25,7 @@ La meta de largo plazo es una organización que aprende: que registra qué funci
 El modelo apila tres niveles sobre una base común, y cada uno depende del anterior.
 
 <figure>
-  <img src="/images/posts/post-005-mas-alla-de-los-pilotos-modelo-operativo-ia/01-modelo-tres-niveles.svg" alt="Diagrama del modelo operativo habilitado por IA: tres niveles (personas, procesos y núcleo del negocio) sobre una base transversal" />
+  <img width="1400" height="820" src="/images/posts/post-005-mas-alla-de-los-pilotos-modelo-operativo-ia/01-modelo-tres-niveles.svg" alt="Diagrama del modelo operativo habilitado por IA: tres niveles (personas, procesos y núcleo del negocio) sobre una base transversal" />
   <figcaption>El modelo de tres niveles sobre una base transversal de datos, integración, seguridad, gobierno, evaluación, conocimiento y gestión del cambio.</figcaption>
 </figure>
 

@@ -34,7 +34,7 @@ Una visita cambia tres cosas:
 ## Durante la visita: qué observar
 
 <figure class="diagrama">
-  <img src="/images/posts/post-023-primera-visita-a-planta/01-flujo-visita-planta.svg" alt="Diagrama: recibo de materiales, proceso y ensamble, pruebas y calidad, empaque y despacho, con una pregunta para observar en cada etapa" />
+  <img width="1018" height="258" src="/images/posts/post-023-primera-visita-a-planta/01-flujo-visita-planta.svg" alt="Diagrama: recibo de materiales, proceso y ensamble, pruebas y calidad, empaque y despacho, con una pregunta para observar en cada etapa" />
   <figcaption>Qué observar en cada etapa del flujo de material.</figcaption>
 </figure>
 
