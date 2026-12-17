@@ -5,7 +5,7 @@ date: "25-Nov-2026"
 author: "Pablo Lucero"
 category: "Ciberseguridad Industrial"
 image: "/images/posts/post-027-wannacry-vs-stuxnet/00-portada.jpg"
-excerpt: "Los ataques sofisticados de estados acaparan titulares, pero lo que más para plantas es el ransomware que entra por IT. Qué aprender de WannaCry y Colonial Pipeline."
+excerpt: "Los ataques sofisticados de estados acaparan titulares, pero lo que más paraliza plantas es el ransomware que entra por IT. Qué aprender de WannaCry y Colonial Pipeline."
 seoDescription: "Los ataques de estados acaparan titulares, pero lo que más paraliza plantas es el ransomware que entra por IT. Lecciones de WannaCry y Colonial Pipeline."
 ---
 
