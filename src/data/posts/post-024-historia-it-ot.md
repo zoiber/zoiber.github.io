@@ -6,12 +6,14 @@ author: "Pablo Lucero"
 category: "Arquitectura Industrial"
 image: "/images/posts/post-024-historia-it-ot/00-portada.jpg"
 excerpt: "Silos felices, convergencia de infraestructura y convergencia de datos: las tres eras de la relación entre IT y OT y lo que cada una dejó como herencia en las plantas de hoy."
+seoTitle: "De los silos a la convergencia: 50 años de IT y OT"
+seoDescription: "Silos felices, convergencia de infraestructura y convergencia de datos: las tres eras de IT y OT y lo que cada una dejó en las plantas de hoy."
 ---
 
 Para entender por qué IT y OT se entienden tan poco, ayuda mirar hacia atrás. La relación entre ambos mundos pasó por tres eras, y cada una dejó huellas que todavía se ven en cualquier planta: en la red, en los servidores, en los organigramas y, sobre todo, en la forma en que cada equipo piensa.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-024-historia-it-ot/01-tres-eras-it-ot.svg" alt="Diagrama: silos felices de 1980 a 2000, convergencia de infraestructura de 2000 a 2020 y convergencia de datos desde 2020" />
+  <img width="763" height="110" src="/images/posts/post-024-historia-it-ot/01-tres-eras-it-ot.svg" alt="Diagrama: silos felices de 1980 a 2000, convergencia de infraestructura de 2000 a 2020 y convergencia de datos desde 2020" />
   <figcaption>Las tres eras de la relación entre IT y OT.</figcaption>
 </figure>
 

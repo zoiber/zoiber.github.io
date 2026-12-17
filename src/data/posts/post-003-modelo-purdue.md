@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Arquitectura Industrial"
 image: "/images/posts/post-003-modelo-purdue/00-portada.jpg"
 excerpt: "Una explicación práctica del modelo Purdue para ordenar sistemas OT/IT, responsabilidades, flujos de información y decisiones de arquitectura industrial."
+seoTitle: "Modelo Purdue explicado para ingenieros"
 ---
 
 En automatización industrial es común comenzar resolviendo problemas puntuales.

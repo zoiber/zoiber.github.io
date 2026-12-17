@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Inteligencia Artificial"
 image: "/images/posts/post-028-gemelo-fisico-y-digital/00-portada.jpg"
 excerpt: "El valor se crea en el gemelo físico, la planta real, y se representa en muchos gemelos digitales parciales. Entender esa relación aclara qué puede y qué no puede hacer la IA."
+seoTitle: "Gemelo físico y gemelos digitales en una planta"
+seoDescription: "El valor se crea en la planta real y se representa en muchos gemelos digitales parciales. Entender esa relación aclara qué puede hacer la IA y qué no."
 ---
 
 "Gemelo digital" es una de esas expresiones que significan todo y nada. Para algunos es un modelo 3D animado de la planta. Para otros, una simulación de proceso. Para otros, un tablero con datos en tiempo real. Antes de discutir cuál es el correcto, conviene dar un paso atrás y reconocer algo más básico: toda planta vive en dos mundos.
@@ -23,7 +25,7 @@ El gemelo físico también es el que impone las reglas. Las máquinas se desgast
 El segundo mundo es el digital, y no es uno solo. Una planta tiene muchos gemelos digitales parciales, cada uno con su propósito:
 
 <figure class="diagrama">
-  <img src="/images/posts/post-028-gemelo-fisico-y-digital/01-gemelo-fisico-y-digitales.svg" alt="Diagrama: la planta real alimenta a SCADA, historiador, MES, ERP y modelos de simulación o IA, que devuelven decisiones y acciones" />
+  <img width="508" height="439" src="/images/posts/post-028-gemelo-fisico-y-digital/01-gemelo-fisico-y-digitales.svg" alt="Diagrama: la planta real alimenta a SCADA, historiador, MES, ERP y modelos de simulación o IA, que devuelven decisiones y acciones" />
   <figcaption>Un gemelo físico y muchos gemelos digitales parciales.</figcaption>
 </figure>
 

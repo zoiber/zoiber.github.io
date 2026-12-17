@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-016-primero-no-explotar/00-portada.jpg"
 excerpt: "Lo hecho a medida, la seguridad primero y los ciclos de vida largos: tres rasgos que explican por qué Operaciones juzga la tecnología por lo que podría salir mal."
+seoDescription: "Lo hecho a medida, la seguridad primero y los ciclos de vida largos: tres rasgos que explican por qué OT juzga la tecnología por lo que podría salir mal."
 ---
 
 Si alguna vez presentaste una solución brillante en planta y la primera pregunta fue "¿y qué pasa si se cae?", ya conociste la manera en que Operaciones u OT evalúa la tecnología. No juzga por lo que promete, sino por lo que podría salir mal. Para alguien que viene de IT, donde la conversación suele empezar por los beneficios, esto puede sentirse como resistencia al cambio. No lo es. Es un filtro que existe por buenas razones, y entenderlo es la forma más rápida de que tus propuestas avancen.
@@ -39,7 +40,7 @@ Para IT esto es un riesgo de seguridad evidente, y tiene razón. Para Operacione
 ## El filtro por el que pasa tu propuesta
 
 <figure class="diagrama">
-  <img src="/images/posts/post-016-primero-no-explotar/01-filtro-propuesta.svg" alt="Diagrama de decisión: seguridad, producción, adaptación a la planta y ventana de mantenimiento antes de un piloto controlado" />
+  <img width="636" height="617" src="/images/posts/post-016-primero-no-explotar/01-filtro-propuesta.svg" alt="Diagrama de decisión: seguridad, producción, adaptación a la planta y ventana de mantenimiento antes de un piloto controlado" />
   <figcaption>El filtro por el que pasa una propuesta de tecnología nueva en planta.</figcaption>
 </figure>
 

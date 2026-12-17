@@ -37,7 +37,7 @@ Una carpeta por post, con el mismo nombre que su archivo en `src/data/posts/`.
 ## Convenciones
 - Nombres en minúsculas, sin espacios ni tildes: `01-portada.jpg`, `02-diagrama-purdue.png`.
 - `00-portada.jpg` (o `.webp`): imagen del frontmatter (`image:`). Recomendado 1400 px de ancho.
-- Formatos: `.jpg`/`.webp` para fotos, `.png`/`.svg` para diagramas. Idealmente < 300 KB por imagen.
+- Formatos: `.webp` para fotos (con `sharp`, calidad ~78, máximo 1600 px de ancho), `.svg` o `.png` para diagramas. Idealmente < 150 KB por imagen; el CI rechaza las de más de 300 KB.
 - Carpeta nueva para cada post: `post-00X-<slug>/`.
 
 ## Cómo usarlas
@@ -49,8 +49,21 @@ En el frontmatter:
 image: "/images/posts/post-004-icc-2026-ignition-community-conference/00-portada.jpg"
 ```
 
-En el cuerpo Markdown:
+En el cuerpo, con su ancho y alto reales (en píxeles; en un SVG, los dos últimos números de `viewBox`). Así el navegador reserva el hueco y el texto no salta al cargar la imagen:
 
-```markdown
-![Descripción de la imagen](/images/posts/post-004-icc-2026-ignition-community-conference/01-ejemplo.png)
+```html
+<figure>
+  <img width="1600" height="900" src="/images/posts/post-004-icc-2026-ignition-community-conference/01-ejemplo.webp" alt="Descripción de la imagen" />
+  <figcaption>Pie de foto.</figcaption>
+</figure>
 ```
+
+## Título y descripción para Google
+Google corta los títulos de más de ~60 caracteres y las descripciones de más de ~160. Si el título o el `excerpt` del artículo son más largos, añade en la cabecera una versión corta solo para buscadores; en la web y al compartir en redes se sigue viendo la completa:
+
+```yaml
+seoTitle: "Modelo Purdue explicado para ingenieros"
+seoDescription: "Resumen de 160 caracteres como máximo."
+```
+
+El build avisa (`aviso post-…: título de N caracteres`) cuando falta alguno. La marca " | Pablo Lucero" se añade sola si cabe.

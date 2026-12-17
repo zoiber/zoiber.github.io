@@ -68,7 +68,7 @@ const AboutPage = () => {
             </div>
             <div className="text-center">
               <div className="relative inline-block">
-                <img src="/images/pablo-lucero.jpg" alt="Foto profesional de Pablo Lucero" width="256" height="256" className="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover mx-auto shadow-lg" />
+                <img src="/images/pablo-lucero.webp" alt="Foto profesional de Pablo Lucero" width="256" height="256" className="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover mx-auto shadow-lg" />
                 <div className="absolute bottom-2 right-2 bg-amber-500 p-3 rounded-full text-white shadow-md">
                   <Award size={24} />
                 </div>

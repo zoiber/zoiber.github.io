@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-013-irreversibilidad-en-planta/00-portada.jpg"
 excerpt: "IT está diseñada para el cambio y Operaciones para la estabilidad. No son personalidades opuestas: son respuestas racionales a restricciones distintas."
+seoTitle: "IT revierte despliegues; Operaciones no revierte lotes"
 ---
 
 En IT, un despliegue que sale mal tiene remedio: se revierte la versión, se restaura una copia de seguridad. Doloroso, pero reversible. En una planta, el lote que se está produciendo no tiene botón de deshacer. Si la temperatura del horno se salió de rango, si la receta cargó mal o si una prensa estampó doscientas piezas fuera de tolerancia, ese material ya está transformado. Se reprocesa, se desecha o, en el peor caso, llega al cliente.
@@ -17,7 +18,7 @@ Esa diferencia explica gran parte de la fricción entre IT y Operaciones, y casi
 Dicho en corto: IT está diseñada para el cambio y optimiza la agilidad, la mejora iterativa y el despliegue rápido. Parchea mensualmente, hace pruebas A/B, gestiona infraestructura como código y celebra un 99,9 % de disponibilidad. Operaciones está construida para la estabilidad y mide el tiempo de actividad en dinero perdido por minuto. Hay plantas donde una parada no planificada cuesta millones, y servicios como el agua donde el "tiempo de inactividad aceptable" simplemente no existe.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-013-irreversibilidad-en-planta/01-cambio-reversible-vs-irreversible.svg" alt="Diagrama: en IT un despliegue fallido se revierte y se itera, en Operaciones un cambio fallido deja material ya transformado" />
+  <img width="874" height="545" src="/images/posts/post-013-irreversibilidad-en-planta/01-cambio-reversible-vs-irreversible.svg" alt="Diagrama: en IT un despliegue fallido se revierte y se itera, en Operaciones un cambio fallido deja material ya transformado" />
   <figcaption>En IT un cambio fallido se revierte. En Operaciones, el material ya está transformado.</figcaption>
 </figure>
 

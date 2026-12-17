@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-001-transformacion-digital/00-portada.jpg"
 excerpt: "Una visión práctica de la transformación digital industrial: por qué no consiste en comprar tecnología y cómo conectar personas, procesos y tecnología para generar mejoras sostenibles en planta."
+seoDescription: "Por qué la transformación digital industrial no consiste en comprar tecnología y cómo conectar personas, procesos y tecnología para mejorar la planta."
 ---
 
 Durante los últimos años, transformación digital se ha convertido en uno de esos términos que aparecen prácticamente en cualquier conversación sobre el futuro de la industria. Sensores, robots, dashboards, inteligencia artificial, sistemas MES, plataformas IIoT, analítica, cloud, aplicaciones móviles, realidad aumentada y muchas otras tecnologías suelen aparecer inmediatamente cuando se habla del tema.

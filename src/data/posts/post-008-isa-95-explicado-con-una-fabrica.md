@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Arquitectura Industrial"
 image: "/images/posts/post-008-isa-95-explicado-con-una-fabrica/00-portada.jpg"
 excerpt: "Qué es ISA-95, cómo se leen sus niveles y modelos, y cómo aplicarlo a una fábrica real de refrigeradores: desde la orden del ERP hasta el número de serie en la línea."
+seoDescription: "Qué es ISA-95, cómo leer sus niveles y modelos, y cómo aplicarlo a una fábrica de refrigeradores: de la orden del ERP al número de serie en la línea."
 ---
 
 Si alguna vez estuviste en una reunión donde desde el ERP decían que se habían fabricado 1.200 productos, el SCADA decía 1.180 y el supervisor de línea decía "más o menos 1.150, porque hubo reprocesos", ya conoces el problema que ISA-95 intenta resolver.
@@ -55,7 +56,7 @@ ISA-95 organiza las funciones de una empresa industrial en cinco niveles. La cla
 | **0** | El proceso físico | Tiempo real | El poliuretano reaccionando dentro del gabinete. |
 
 <figure>
-  <img src="/images/posts/post-008-isa-95-explicado-con-una-fabrica/01-isa95-niveles-fabrica.svg" alt="Niveles funcionales de ISA-95 aplicados a una fábrica de refrigeradores: del nivel 4 (ERP) al nivel 0 (proceso físico), con los cuatro flujos de información entre el nivel 4 y el nivel 3" />
+  <img width="960" height="520" src="/images/posts/post-008-isa-95-explicado-con-una-fabrica/01-isa95-niveles-fabrica.svg" alt="Niveles funcionales de ISA-95 aplicados a una fábrica de refrigeradores: del nivel 4 (ERP) al nivel 0 (proceso físico), con los cuatro flujos de información entre el nivel 4 y el nivel 3" />
   <figcaption>Los cinco niveles funcionales de ISA-95 en la fábrica de ejemplo, con su escala de tiempo y los cuatro flujos que cruzan la frontera entre el ERP y la planta.</figcaption>
 </figure>
 

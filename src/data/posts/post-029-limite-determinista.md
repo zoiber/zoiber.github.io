@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Inteligencia Artificial"
 image: "/images/posts/post-029-limite-determinista/00-portada.jpg"
 excerpt: "Misma entrada, misma salida: el criterio que separa lo que la automatización clásica puede hacer sola de lo que requiere juicio humano o IA, y por qué esa frontera define cómo usar la IA en planta."
+seoTitle: "El límite determinista: qué automatizar y qué no"
+seoDescription: "Misma entrada, misma salida: el criterio que separa lo que la automatización puede hacer sola de lo que requiere juicio humano o IA en planta."
 ---
 
 La automatización industrial lleva cincuenta años funcionando bajo una regla muy simple: la misma entrada produce siempre la misma salida. Si la presión supera el límite, la válvula se abre. Si la guarda de seguridad está abierta, la prensa no baja. Siempre, sin excepción, sin interpretación.
@@ -41,7 +43,7 @@ Pero muchas decisiones de planta no caben en una regla:
 Aquí las entradas son ambiguas, incompletas o cambian con el contexto. Dos expertos pueden llegar a conclusiones distintas con los mismos datos. Durante décadas, este territorio fue exclusivo del juicio humano: el supervisor con experiencia, el ingeniero de procesos, el técnico que "escucha" la máquina.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-029-limite-determinista/01-limite-determinista.svg" alt="Diagrama: enclavamientos, lazos de control y secuencias del lado determinista, diagnóstico, causa raíz y planificación más allá del límite" />
+  <img width="849" height="456" src="/images/posts/post-029-limite-determinista/01-limite-determinista.svg" alt="Diagrama: enclavamientos, lazos de control y secuencias del lado determinista, diagnóstico, causa raíz y planificación más allá del límite" />
   <figcaption>El límite determinista: de un lado actúan solos el PLC y las reglas. Del otro, el juicio humano apoyado por IA.</figcaption>
 </figure>
 

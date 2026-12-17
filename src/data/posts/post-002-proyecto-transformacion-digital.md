@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Gestión de Proyectos"
 image: "/images/posts/post-002-proyecto-transformacion-digital/00-portada.jpg"
 excerpt: "Una metodología práctica para convertir un problema operacional en un proyecto con alcance, arquitectura, adopción, KPI y evaluación económica."
+seoTitle: "Cómo estructurar un proyecto de transformación digital"
 ---
 
 En transformación digital industrial es fácil comenzar por la tecnología. Un nuevo sistema MES, una plataforma IIoT, sensores, una aplicación, un dashboard, inteligencia artificial o la integración de una máquina pueden parecer el punto de partida natural de un proyecto. Sin embargo, implementar tecnología no significa necesariamente transformar un proceso.

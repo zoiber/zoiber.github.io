@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-022-costo-parada-de-planta/00-portada.jpg"
 excerpt: "En una planta de proceso continuo, cada día detenido puede costar del orden de un millón de dólares. Qué enseña eso sobre cómo se planifican los cambios tecnológicos en cualquier industria."
+seoTitle: "Por qué una parada de planta puede costar un millón al día"
+seoDescription: "En proceso continuo, cada día de planta detenida puede costar del orden de un millón de dólares. Qué enseña eso sobre planificar cambios tecnológicos."
 ---
 
 Imagina una planta de craqueo con vapor: el corazón de una petroquímica, donde se rompen moléculas de hidrocarburos a más de 800 °C para producir etileno y propileno, la base de casi todos los plásticos. Funciona las 24 horas, todos los días, durante años. Detenerla no es apagar un interruptor: es un proceso de días, con riesgos propios, y volver a arrancarla toma otro tanto.
@@ -34,7 +36,7 @@ Sumado todo, la cifra real puede estar bastante por encima del margen perdido.
 En una planta así, los cambios grandes solo se hacen durante la parada general (en inglés, *turnaround*), que ocurre cada cuatro a seis años. Durante unas semanas, miles de personas ejecutan decenas de miles de tareas: inspecciones, reparaciones, reemplazos y, entre ellas, las actualizaciones de los sistemas de control.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-022-costo-parada-de-planta/01-ciclo-parada-general.svg" alt="Diagrama: planificación de 12 a 24 meses, ingeniería y pruebas, parada general, arranque y 4 a 6 años de operación continua" />
+  <img width="313" height="504" src="/images/posts/post-022-costo-parada-de-planta/01-ciclo-parada-general.svg" alt="Diagrama: planificación de 12 a 24 meses, ingeniería y pruebas, parada general, arranque y 4 a 6 años de operación continua" />
   <figcaption>En una planta de proceso continuo, la parada general es la única ventana para los cambios mayores.</figcaption>
 </figure>
 

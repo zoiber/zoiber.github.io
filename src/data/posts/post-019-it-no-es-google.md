@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-019-it-no-es-google/00-portada.jpg"
 excerpt: "La mayoría de los equipos de IT en manufactura son inexistentes o son pequeños y están sobrecargados. Entenderlo es el primer paso para construir una alianza productiva con Operaciones."
+seoDescription: "En manufactura, la mayoría de los equipos de IT no existen o son pequeños y están sobrecargados. Entenderlo es el primer paso para aliarse con Operaciones."
 ---
 
 Pregunta en la planta qué es IT y escucharás casi siempre lo mismo: la laptop que no se conecta al Wi-Fi, el ERP para planificar y el tablero de Power BI que se congela justo en la reunión importante. IT como el departamento de contraseñas, impresoras y políticas. En el mejor caso, un mal necesario, en el peor, una barrera.
@@ -17,7 +18,7 @@ Esa percepción tiene motivos reales, pero se queda en la superficie. Y parte de
 Hay que decirlo sin rodeos: no todos los departamentos de IT son Google, de hecho, la mayoría ni siquiera está cerca. En muchas empresas manufactureras, IT es un equipo pequeño, sobrecargado y con presupuesto limitado, que se ocupa a la vez de esto:
 
 <figure class="diagrama">
-  <img src="/images/posts/post-019-it-no-es-google/01-carga-de-it.svg" alt="Diagrama: lo que ya atiende un equipo de IT pequeño en manufactura y lo que además se le pide: plataforma de datos industriales, analítica en el borde e IA" />
+  <img width="560" height="554" src="/images/posts/post-019-it-no-es-google/01-carga-de-it.svg" alt="Diagrama: lo que ya atiende un equipo de IT pequeño en manufactura y lo que además se le pide: plataforma de datos industriales, analítica en el borde e IA" />
   <figcaption>Lo que ya atiende un equipo de IT típico en manufactura, y lo que además se le pide.</figcaption>
 </figure>
 

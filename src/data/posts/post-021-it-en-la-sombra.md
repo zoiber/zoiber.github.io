@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-021-it-en-la-sombra/00-portada.jpg"
 excerpt: "Macros, bases en Access, paneles hechos por pasantes y una Raspberry Pi en un tablero eléctrico: qué es la IT en la sombra en planta, por qué nace y cómo tratarla sin destruir su valor."
+seoTitle: "La Raspberry Pi en el gabinete: la IT en la sombra"
+seoDescription: "Macros, bases en Access y una Raspberry Pi en un tablero eléctrico: qué es la IT en la sombra, por qué nace y cómo tratarla sin destruir su valor."
 ---
 
 Si recorres con calma cualquier planta, tarde o temprano la encuentras. Una Raspberry Pi pegada con cinta doble faz dentro de un tablero eléctrico. Un PC de escritorio debajo de una mesa de supervisión con un letrero escrito a mano: "NO APAGAR". Un Excel con macros que calcula el plan de producción de la semana y que solo entiende una persona.
@@ -15,7 +17,7 @@ Eso es la IT en la sombra: sistemas que la operación construyó por su cuenta, 
 ## Las especies más comunes
 
 <figure class="diagrama">
-  <img src="/images/posts/post-021-it-en-la-sombra/01-especies-it-sombra.svg" alt="Diagrama: hojas de cálculo con macros, bases en Access, mini PC o Raspberry Pi, tableros de pasantes, scripts y cuentas personales en la nube como formas de IT en la sombra" />
+  <img width="414" height="579" src="/images/posts/post-021-it-en-la-sombra/01-especies-it-sombra.svg" alt="Diagrama: hojas de cálculo con macros, bases en Access, mini PC o Raspberry Pi, tableros de pasantes, scripts y cuentas personales en la nube como formas de IT en la sombra" />
   <figcaption>Las especies más comunes de IT en la sombra en una planta.</figcaption>
 </figure>
 
@@ -26,7 +28,7 @@ Todos tienen algo en común: nacieron rápido, resolvieron un problema real y na
 La mayoría sigue un ciclo muy parecido, y conocerlo ayuda a detectarlas a tiempo.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-021-it-en-la-sombra/02-ciclo-solucion-sombra.svg" alt="Diagrama: de una necesidad urgente y un pedido en cola a una solución improvisada que se vuelve crítica y termina en crisis" />
+  <img width="225" height="668" src="/images/posts/post-021-it-en-la-sombra/02-ciclo-solucion-sombra.svg" alt="Diagrama: de una necesidad urgente y un pedido en cola a una solución improvisada que se vuelve crítica y termina en crisis" />
   <figcaption>El ciclo típico de una solución sombra: de la urgencia a la crisis.</figcaption>
 </figure>
 

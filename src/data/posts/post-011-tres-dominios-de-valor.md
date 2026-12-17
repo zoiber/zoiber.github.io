@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Transformación Digital Industrial"
 image: "/images/posts/post-011-tres-dominios-de-valor/00-portada.jpg"
 excerpt: "La transformación digital industrial entrega valor en tres dominios: fiabilidad de activos, desempeño del proceso y operaciones sostenibles. Así aparece cada uno en los números."
+seoTitle: "Los tres dominios de valor que le importan al Gerente"
+seoDescription: "La transformación digital industrial entrega valor en tres dominios: fiabilidad de activos, desempeño del proceso y sostenibilidad. Así se ve en los números."
 ---
 
 Cuando un proyecto digital llega a la mesa del Gerente, la pregunta no es "¿qué tecnología usa?" sino "¿qué línea del estado de resultados mueve?". Muchas iniciativas técnicamente sólidas mueren en esa reunión porque se presentan con el idioma equivocado: arquitectura, protocolos, plataformas. El Gerente necesita escuchar otra cosa.
@@ -49,7 +51,7 @@ Los clientes piden huella de carbono por producto. Los reguladores piden trazabi
 ## Los tres están conectados
 
 <figure class="diagrama">
-  <img src="/images/posts/post-011-tres-dominios-de-valor/01-tres-dominios-conectados.svg" alt="Diagrama: fiabilidad de activos, desempeño del proceso y operaciones sostenibles conectados entre sí, con IT, OT y Operaciones compartiendo objetivos y sistemas" />
+  <img width="578" height="654" src="/images/posts/post-011-tres-dominios-de-valor/01-tres-dominios-conectados.svg" alt="Diagrama: fiabilidad de activos, desempeño del proceso y operaciones sostenibles conectados entre sí, con IT, OT y Operaciones compartiendo objetivos y sistemas" />
   <figcaption>Los tres dominios de valor están conectados, y solo se abordan juntos cuando IT, OT y Operaciones comparten objetivos y sistemas.</figcaption>
 </figure>
 

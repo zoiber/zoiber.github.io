@@ -6,6 +6,7 @@ author: "Pablo Lucero"
 category: "Ciberseguridad Industrial"
 image: "/images/posts/post-026-seguridad-por-oscuridad/00-portada.jpg"
 excerpt: "Protocolos propietarios, redes aisladas y "no somos objetivo": por qué las defensas basadas en que nadie conoce tus sistemas dejaron de funcionar en OT y qué hacer en su lugar."
+seoDescription: "Protocolos propietarios, redes aisladas y «no somos objetivo»: por qué la seguridad por oscuridad dejó de funcionar en OT y qué hacer en su lugar."
 ---
 
 Durante años, la ciberseguridad de muchas plantas descansó sobre tres supuestos que casi nadie decía en voz alta:
@@ -47,7 +48,7 @@ Además, el aislamiento tiene un costo operativo. Una red realmente aislada no p
 El ransomware no elige víctimas por su prestigio, sino por su capacidad de pagar y su urgencia por volver a operar. Una planta parada pierde dinero cada hora, y eso la convierte en un blanco ideal. Además, muchos ataques ni siquiera apuntan a la planta: llegan por la red corporativa y se propagan hasta donde pueden. Lo veremos en detalle en el próximo artículo.
 
 <figure class="diagrama">
-  <img src="/images/posts/post-026-seguridad-por-oscuridad/01-supuestos-vs-realidad.svg" alt="Diagrama: protocolos desconocidos, red aislada y nadie nos ataca frente a protocolos documentados, conexiones de terceros y ransomware oportunista" />
+  <img width="592" height="325" src="/images/posts/post-026-seguridad-por-oscuridad/01-supuestos-vs-realidad.svg" alt="Diagrama: protocolos desconocidos, red aislada y nadie nos ataca frente a protocolos documentados, conexiones de terceros y ransomware oportunista" />
   <figcaption>Los tres supuestos de la seguridad por oscuridad frente a la realidad actual.</figcaption>
 </figure>
 

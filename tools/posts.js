@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parsePost, sortPosts } from '../src/utils/frontmatter.js';
+import { LIMITE_DESCRIPCION, LIMITE_TITULO } from '../src/data/paginas.js';
 
 export const DIR_POSTS = path.resolve('src/data/posts');
 export const SITIO = process.env.VITE_SITE_URL || 'https://pablolucero.me';
@@ -20,6 +21,11 @@ export function readPosts() {
       if (!p[campo]) throw new Error(`${p.filename}: falta "${campo}" en la cabecera`);
     }
     if (!/^\/images\/(?:[\w-]+\/)*[\w-]+\.(?:jpe?g|png|webp)$/.test(p.image)) throw new Error(`${p.filename}: imagen no válida "${p.image}"`);
+    // Aviso, no error: un título largo no rompe nada, solo se corta en Google.
+    const titulo = p.seoTitle || p.title;
+    const descripcion = p.seoDescription || p.excerpt;
+    if (titulo.length > LIMITE_TITULO) console.warn(`aviso ${p.filename}: título de ${titulo.length} caracteres; añade "seoTitle" de ${LIMITE_TITULO} o menos`);
+    if (descripcion.length > LIMITE_DESCRIPCION) console.warn(`aviso ${p.filename}: descripción de ${descripcion.length} caracteres; añade "seoDescription" de ${LIMITE_DESCRIPCION} o menos`);
     vistos.add(p.slug);
   }
   return sortPosts(posts);

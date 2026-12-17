@@ -1,34 +1,16 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Calendar, User, ArrowLeft, Linkedin, X, Facebook } from 'lucide-react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
-import rehypeRaw from 'rehype-raw';
-import rehypeSanitize, { defaultSchema } from 'rehype-sanitize';
 import LoadError from '@/components/LoadError';
-import MarkdownTable from '@/components/MarkdownTable';
 import Seo from '@/components/Seo';
 import { paginaDePost } from '@/data/paginas';
 import NotFoundPage from '@/pages/NotFoundPage';
 import { getPostBySlug, loadPostContent } from '../utils/blogLoader';
 import { portada, SIZES_ARTICULO } from '../utils/portada';
 
-// HTML permitido dentro del markdown de los posts: el por defecto (sin scripts ni
-// manejadores) más <figure>/<figcaption> y la clase de <figure>.
-const esquemaPosts = {
-  ...defaultSchema,
-  tagNames: [...(defaultSchema.tagNames || []), 'figure', 'figcaption'],
-  attributes: {
-    ...defaultSchema.attributes,
-    figure: [['className', 'diagrama']],
-  },
-};
-
-const componentes = {
-  table: MarkdownTable,
-  img: ({ node, ...props }) => <img {...props} loading="lazy" decoding="async" />,
-};
+const ContenidoPost = lazy(() => import('@/components/ContenidoPost').catch(() => ({ default: LoadError })));
+const cargando = <p role="status" className="py-12 text-center text-gray-500">Cargando el artículo…</p>;
 
 const BlogPostPage = () => {
   const { postId } = useParams();
@@ -97,16 +79,10 @@ const BlogPostPage = () => {
             </div>
 
             <div className="prose lg:prose-xl max-w-none text-gray-700">
-              {content === null ? (
-                <p role="status" className="py-12 text-center text-gray-500">Cargando el artículo…</p>
-              ) : (
-                <ReactMarkdown
-                  remarkPlugins={[remarkGfm]}
-                  rehypePlugins={[rehypeRaw, [rehypeSanitize, esquemaPosts]]}
-                  components={componentes}
-                >
-                  {content}
-                </ReactMarkdown>
+              {content === null ? cargando : (
+                <Suspense fallback={cargando}>
+                  <ContenidoPost texto={content} />
+                </Suspense>
               )}
             </div>
 

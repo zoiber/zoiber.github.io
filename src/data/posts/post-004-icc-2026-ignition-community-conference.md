@@ -6,6 +6,8 @@ author: "Pablo Lucero"
 category: "Eventos e Industria 4.0"
 image: "/images/posts/post-004-icc-2026-ignition-community-conference/00-portada.jpg"
 excerpt: "Síntesis de 17 sesiones y del ecosistema de proveedores del ICC 2026: contexto de datos, eventos, IA con evidencia, cierre del ciclo hasta la acción y adopción a escala."
+seoTitle: "ICC 2026: lo que dejó la Ignition Community Conference"
+seoDescription: "Síntesis de 17 sesiones del ICC 2026 y su ecosistema de proveedores: contexto de datos, eventos, IA con evidencia, cierre del ciclo y adopción a escala."
 ---
 
 La Ignition Community Conference (ICC) suele describirse como un evento sobre una plataforma. Después de revisar 17 sesiones y los materiales de 13 proveedores del ICC 2026, mi lectura es otra: fue una conferencia sobre qué hace falta para que un dato industrial termine en una decisión.
@@ -43,7 +45,7 @@ Varias charlas, desde enfoques distintos, llegaron a la misma conclusión: la je
 Flow Software propuso pasar de una jerarquía de datos a un **modelo de conocimiento** que describa activos, procesos, materiales y sus relaciones, con relaciones dependientes del tiempo y control de versiones. Thred Cloud planteó un **grafo de conocimiento operativo** con una recomendación que me pareció muy sensata: no modelar toda la empresa de una vez, sino empezar con una pregunta urgente y un contexto mínimo viable.
 
 <figure>
-  <img src="/images/posts/post-004-icc-2026-ignition-community-conference/01-grafo-conocimiento-datos-operativos.jpg" alt="Diapositiva del ICC 2026 con un grafo de conocimiento que conecta ERP, MES, PLM, SCM y otros sistemas sobre una plataforma de inteligencia" />
+  <img width="1600" height="900" src="/images/posts/post-004-icc-2026-ignition-community-conference/01-grafo-conocimiento-datos-operativos.webp" alt="Diapositiva del ICC 2026 con un grafo de conocimiento que conecta ERP, MES, PLM, SCM y otros sistemas sobre una plataforma de inteligencia" />
   <figcaption>Los datos operativos como base de la inteligencia: un grafo de conocimiento que relaciona ERP, MES, PLM, SCM y otros sistemas de la planta.</figcaption>
 </figure>
 
@@ -84,7 +86,7 @@ Por eso retrabajos, asociaciones padre-hijo y excepciones deben diseñarse antes
 Una diapositiva resumió bien el ambiente: toda empresa industrial operará dos fábricas, la física que produce y una "fábrica de IA" digital que genera la inteligencia que la gobierna.
 
 <figure>
-  <img src="/images/posts/post-004-icc-2026-ignition-community-conference/02-nvidia-fabrica-ia.jpg" alt="Diapositiva con una cita de Jensen Huang, fundador y CEO de NVIDIA, sobre las dos fábricas de toda empresa industrial" />
+  <img width="1600" height="900" src="/images/posts/post-004-icc-2026-ignition-community-conference/02-nvidia-fabrica-ia.webp" alt="Diapositiva con una cita de Jensen Huang, fundador y CEO de NVIDIA, sobre las dos fábricas de toda empresa industrial" />
   <figcaption>Diapositiva presentada en el ICC 2026 con una cita de Jensen Huang, fundador y CEO de NVIDIA.</figcaption>
 </figure>
 
@@ -97,7 +99,7 @@ La IA estuvo presente en buena parte de las sesiones, con un tono realista. Los 
 - **El experto sigue siendo responsable.** En el caso de Seeq aplicado a centros de datos, el asistente ayudó a correlacionar alarmas y a buscar el desencadenante, con trazabilidad a señales, intervalos y consultas, pero la interpretación quedó en manos del especialista.
 
 <figure>
-  <img src="/images/posts/post-004-icc-2026-ignition-community-conference/03-catalyst-agent-module.jpg" alt="Presentador en el escenario del ICC 2026 frente a la diapositiva del Catalyst Agent Module" />
+  <img width="1600" height="900" src="/images/posts/post-004-icc-2026-ignition-community-conference/03-catalyst-agent-module.webp" alt="Presentador en el escenario del ICC 2026 frente a la diapositiva del Catalyst Agent Module" />
   <figcaption>El Catalyst Agent Module, presentado en el escenario del ICC 2026.</figcaption>
 </figure>
 
@@ -144,7 +146,7 @@ Factory Stack presentó un enfoque modular para desplegar soluciones de forma re
 La keynote y el Onboarding Blueprint apuntaron al mismo lugar: la continuidad de una solución depende de una comunidad capaz de formar talento, de equipos que puedan construir, revisar, operar y corregir sin depender de una sola persona, y de soporte y seguridad después de la puesta en marcha.
 
 <figure>
-  <img src="/images/posts/post-004-icc-2026-ignition-community-conference/04-onboarding-timeline.jpg" alt="Diapositiva Onboarding Timeline con dos niveles de formación en Ignition que combinan autoestudio e instrucción dirigida" />
+  <img width="1600" height="900" src="/images/posts/post-004-icc-2026-ignition-community-conference/04-onboarding-timeline.webp" alt="Diapositiva Onboarding Timeline con dos niveles de formación en Ignition que combinan autoestudio e instrucción dirigida" />
   <figcaption>El Onboarding Timeline de la charla de capacitación: dos niveles que combinan autoestudio (91 h en total) e instrucción dirigida (144 h).</figcaption>
 </figure>
 
@@ -214,6 +216,6 @@ El ecosistema es amplio y avanza rápido. Precisamente por eso, la ventaja compe
 ---
 
 <figure>
-  <img src="/images/posts/post-004-icc-2026-ignition-community-conference/05-pablo-icc-2026.jpg" alt="El autor en el photocall de la Ignition Community Conference 2026" />
+  <img width="1400" height="935" src="/images/posts/post-004-icc-2026-ignition-community-conference/05-pablo-icc-2026.webp" alt="El autor en el photocall de la Ignition Community Conference 2026" />
   <figcaption>En el ICC 2026.</figcaption>
 </figure>
